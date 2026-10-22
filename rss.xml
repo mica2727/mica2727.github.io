@@ -9,20 +9,20 @@
     <managingEditor>Ixios</managingEditor>
     <webMaster>Ixios</webMaster>
     <author>Ixios</author>
-    <pubDate>2026-10-10T14:47:41.197Z</pubDate>
-    <lastBuildDate>2026-10-10T14:47:41.197Z</lastBuildDate>
+    <pubDate>2026-10-22T20:00:06.400Z</pubDate>
+    <lastBuildDate>2026-10-22T20:00:06.400Z</lastBuildDate>
     <generator>Astro Litos Theme</generator>
     <atom:link href="https://mica2727.github.io/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
-      <title>My Post</title>
+      <title>Mon premier article</title>
       <link>https://mica2727.github.io/posts/mypost</link>
       <guid>https://mica2727.github.io/posts/mypost</guid>
       <updated>2026-10-10T00:00:00.000Z</updated>
       <pubDate>2026-10-10T00:00:00.000Z</pubDate>
-      <description><![CDATA[]]></description>
-      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_Z1UoMh2.webp" alt="My Post" style="width: 100%; height: auto; margin-bottom: 1em;" />
-<p>Test</p>]]></content:encoded>
+      <description><![CDATA[Description et utilité de ce site]]></description>
+      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_Z1UoMh2.webp" alt="Mon premier article" style="width: 100%; height: auto; margin-bottom: 1em;" />
+<p>( En cours de rédaction )</p>]]></content:encoded>
       <author>Ixios</author>
       <category>Test</category><category>MyPost</category>
     </item>

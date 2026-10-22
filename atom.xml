@@ -5,7 +5,7 @@
   <subtitle>Toutes mes créations, à venir, ou déjà réalisé, mon propre blog.</subtitle>
   <link href="https://mica2727.github.io/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://mica2727.github.io" rel="alternate" type="text/html"/>
-  <updated>2026-10-10T14:47:40.377Z</updated>
+  <updated>2026-10-22T20:00:05.777Z</updated>
   <language>fr</language>
   <id>https://mica2727.github.io/</id>
   <author>
@@ -16,7 +16,7 @@
   <rights>Copyright © 2026 Ixios</rights>
   
   <entry>
-    <title>My Post</title>
+    <title>Mon premier article</title>
     <link href="https://mica2727.github.io/posts/mypost" rel="alternate" type="text/html"/>
     <id>https://mica2727.github.io/posts/mypost</id>
     <updated>2026-10-10T00:00:00.000Z</updated>
@@ -24,9 +24,9 @@
     <author>
       <name>Ixios</name>
     </author>
-    <summary type="text"></summary>
-    <content type="html"><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_Z1UoMh2.webp" alt="My Post" style="width: 100%; height: auto; margin-bottom: 1em;" />
-<p>Test</p>]]></content>
+    <summary type="text">Description et utilité de ce site</summary>
+    <content type="html"><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_Z1UoMh2.webp" alt="Mon premier article" style="width: 100%; height: auto; margin-bottom: 1em;" />
+<p>( En cours de rédaction )</p>]]></content>
     <category term="Test" />
     <category term="MyPost" />
   </entry>

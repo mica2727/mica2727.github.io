@@ -9,20 +9,245 @@
     <managingEditor>Ixios</managingEditor>
     <webMaster>Ixios</webMaster>
     <author>Ixios</author>
-    <pubDate>2026-10-22T20:00:06.400Z</pubDate>
-    <lastBuildDate>2026-10-22T20:00:06.400Z</lastBuildDate>
+    <pubDate>2026-11-30T09:41:47.102Z</pubDate>
+    <lastBuildDate>2026-11-30T09:41:47.102Z</lastBuildDate>
     <generator>Astro Litos Theme</generator>
     <atom:link href="https://mica2727.github.io/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
-      <title>Mon premier article</title>
+      <title>Ma roadmap</title>
       <link>https://mica2727.github.io/posts/mypost</link>
       <guid>https://mica2727.github.io/posts/mypost</guid>
       <updated>2026-10-10T00:00:00.000Z</updated>
       <pubDate>2026-10-10T00:00:00.000Z</pubDate>
-      <description><![CDATA[Description et utilité de ce site]]></description>
-      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_Z1UoMh2.webp" alt="Mon premier article" style="width: 100%; height: auto; margin-bottom: 1em;" />
-<p>( En cours de rédaction )</p>]]></content:encoded>
+      <description><![CDATA[Description de mes tâches semaines après semaine, sur l avancement de tous mes projets.]]></description>
+      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_Z1UoMh2.webp" alt="Ma roadmap" style="width: 100%; height: auto; margin-bottom: 1em;" />
+<p>Je n’ai jamais osé posté quoique ce soit de tout ce que je fais depuis des années, par peur, mais il est temps de changer tout celà
+désormais vous verrez les avancés de tous mes projets, sans toute fois dévoilé quoique ce soit de technique.</p>
+<p>J’utilise l’IA dans un but de cohérance de mes projets, elle ne génère pas de code pour moi je m’y refuse,
+Je ne sais pas vous, mais si une IA génère du code, ce n’est pas le votre, il faut en plus l’analyser, et
+si vous générer un projet entier à coup sur, il sera raté, car elle est incapable de le continuer, d’autant plus si il est énorme,
+elle finit par perdre le fil. Et pour le debugguer, vous serez obligé de tout supprimer.</p>
+<p>Mais l’IA est très utile en complément de notre code, pour corriger des erreurs, ou des suggestions d’amélioration,
+c’est un assistant de développement, et non pas le créateur du projet.</p>
+<p>Les outils et langage utilisés pour chaque projet.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Projet</th><th>Plateforme</th><th>Techno/Apps/Logiciels</th><th>Langage</th></tr></thead><tbody><tr><td>Fééria Evolved</td><td>Windows</td><td>Godot</td><td>C#</td></tr><tr><td>CrystalAnt</td><td>Aucune</td><td>Blender</td><td>Aucun</td></tr><tr><td>HopCalorieGPS</td><td>Android</td><td>Flutter</td><td>Kotlin/Dart</td></tr><tr><td>HopCalorie</td><td>Web</td><td>Node/Vue/Electron</td><td>TypeScript</td></tr><tr><td>PortFolio (ici)</td><td>Web</td><td>Astro</td><td>TypeScript/Mdx</td></tr></tbody></table>
+<p>RoadMap des projets semaines après semaines (plus de détails plus bas)</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Projet</th><th>Période</th><th>ID</th></tr></thead><tbody><tr><td>Fééria Evolved</td><td>du 09 au 15 novembre 2026</td><td>000</td></tr><tr><td>CrystalAnt</td><td>du 16 au 22 novembre 2026</td><td>001</td></tr><tr><td>HopCalorieGPS</td><td>du 23 au 29 novembre 2026</td><td>002</td></tr><tr><td>PortFolio (ici)</td><td>du 30 au 06 décembre 2026</td><td>003</td></tr><tr><td>CrystalAnt</td><td>du 07 au 13 décembre 2026</td><td>004</td></tr><tr><td>CrystalAnt</td><td>du 14 au 20 décembre 2026</td><td>005</td></tr><tr><td>CrystalAnt</td><td>du 21 au 27 décembre 2026</td><td>006</td></tr><tr><td>CrystalAnt</td><td>du 28 au 03 janvier 2027</td><td>007</td></tr><tr><td>Fééria Evolved</td><td>du 04 au 10 janvier 2027</td><td>008</td></tr><tr><td>HopCalorieGPS</td><td>du 11 au 17 janvier 2027</td><td>009</td></tr></tbody></table>
+<p>Toutes les tâches réalisées par rapport à leur identifiant au-dessus.</p>
+<ul>
+<li>✔️ = A été réalisé avec succès.</li>
+<li>⭕ = Partiellement réalisé, manque de temps et nécessitera une semaine de plus.</li>
+<li>❌ = Impossible a réalisé par soucis techniques, ou des erreurs se sont passés, nécessite beaucoup d’autre semaine.</li>
+<li>⌛ = En cours de réalisation.</li>
+<li>💎 = Pas encore commencé.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>ID</th><th>Tâches réalisés</th><th>Fait</th></tr></thead><tbody><tr><td>000</td><td>Augmentation de mes compétences sur l’apprentissage, et la création de shader.</td><td>✔️</td></tr><tr><td>001</td><td>Ajustements des derniers millimètres, et teste longue durée sur l’efficacité et l’avenir du projet.</td><td>✔️</td></tr><tr><td>002</td><td>Simplification de la distribution des données sous forme de package, et installation du nouveau système.</td><td>✔️</td></tr><tr><td>003</td><td>Création des pages sur mes projets (la page actuel) ainsi qu’une roadmap, et des articles annexes plus détaillées.</td><td>⌛</td></tr><tr><td>004</td><td>Traque des derniers millimètres de jonction, et d’assemblage, pour ne laisser aucun passage à des fourmis inférieur à 1mm de haut.</td><td>💎</td></tr><tr><td>005</td><td>Suite du 004.</td><td>💎</td></tr><tr><td>006</td><td>Fabrication et prototypage des prochains blocs à assembler pour enfin finalisé et finir l’ADC.</td><td>💎</td></tr><tr><td>007</td><td>Finir l’ADC sans exception. Après cette semaine effectué, le projet reprendras vers Mars due au froid.</td><td>💎</td></tr><tr><td>008</td><td>Continuer sur la classe SharedSettings pour partager des données modulaires entre plusieurs projets Godot à assembler à la fin.</td><td>💎</td></tr><tr><td>009</td><td>Simplification de la distribution des données des tuiles répertorier X/Y/Z sous forme d’un seul et unique package. Continuer à empaqueter tous les autres départements.</td><td>💎</td></tr></tbody></table>
+<p>Vous pouvez aussi me suivre directement sur mon github, ce lien affiche le dépot actuel du site.
+ça vous donne aussi mon github pour suivre les commits effectués chaque semaine.</p>
+<div>
+<a href="https://github.com/mica2727/mica2727.github.io" target="_blank" rel="noopener noreferrer">
+  <div>
+    <div>
+      <div>
+        <div></div>
+        <div>mica2727</div>
+      </div>
+      <div>/</div>
+      <div>mica2727.github.io</div>
+    </div>
+    <div>
+      
+        
+      
+    </div>
+  </div>
+  <div>Loading...</div>
+  <div>
+    <div>
+      
+        
+      
+      <span>0</span>
+    </div>
+    <div>
+      
+        
+      
+      <span>0</span>
+    </div>
+    <div>
+      
+        
+      
+      <span>-</span>
+    </div>
+  </div>
+</a>
+
+              </div>
+<p>Edité le 30.11.26</p>]]></content:encoded>
       <author>Ixios</author>
       <category>Test</category><category>MyPost</category>
     </item>

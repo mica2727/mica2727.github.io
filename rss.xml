@@ -9,11 +9,588 @@
     <managingEditor>Ixios</managingEditor>
     <webMaster>Ixios</webMaster>
     <author>Ixios</author>
-    <pubDate>2026-11-30T09:41:47.102Z</pubDate>
-    <lastBuildDate>2026-11-30T09:41:47.102Z</lastBuildDate>
+    <pubDate>2026-12-03T14:10:59.232Z</pubDate>
+    <lastBuildDate>2026-12-03T14:10:59.232Z</lastBuildDate>
     <generator>Astro Litos Theme</generator>
     <atom:link href="https://mica2727.github.io/rss.xml" rel="self" type="application/rss+xml" />
     
+    <item>
+      <title>HopMapEditor</title>
+      <link>https://mica2727.github.io/posts/hopmapeditor</link>
+      <guid>https://mica2727.github.io/posts/hopmapeditor</guid>
+      <updated>2026-12-02T00:00:00.000Z</updated>
+      <pubDate>2026-12-02T00:00:00.000Z</pubDate>
+      <description><![CDATA[Description détaillé de mon application HopMapEditor]]></description>
+      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_DJGdb.png" alt="HopMapEditor" style="width: 100%; height: auto; margin-bottom: 1em;" />
+<p>Bonjour à tous,</p>
+<p>Ici, je décris toutes les améliorations de l’application HopCalorie, son utilité,
+le pourquoi j’ai créé cette application, et un lien vers le téléchargement de celle-ci.</p>
+<h4>Pourquoi avoir créé cette application ?</h4>
+<ul>
+<li>Pour ne dépendre d’aucune application existante qui récupère des données personnelles et les utilise à des fins commerciales.</li>
+<li>Cette application incorpore toutes les données nécessaires à son utilisation et n’utilise pas de compte, ni de connexion.</li>
+<li>Une application souveraine et locale.</li>
+</ul>
+<h4>Pourquoi est-ce qu’elle est différente des autres, de quoi ce démarque t’elle ?</h4>
+<ul>
+<li>Vos données, toujours VOS données, aucune autre source possible.</li>
+<li>Aucun compte, aucune connexion, ça fonctionne sur votre pc directement.</li>
+<li>Tu as juste à appuyer sur une route et sur une autre route et il trace un itinéraire.</li>
+</ul>
+<p>(Attention, je ne prétends pas du tout faire mieux que les autres algorithmes existants, c’est juste une alternative locale et souveraine)</p>
+<h4>Comment ça fonctionne ?</h4>
+<p>C’est très simple, tu as une carte avec seulement les routes, et tu cliques entre deux routes ça calcule automatiquement l’itinéraire.</p>
+<h4>Comment elle a été créer ?</h4>
+<p>Avec passion! Elle n’est pas terminée pour le moment, et ce n’est pas prévue d’y retravailler ses prochaines semaines.
+Il reste beaucoup de chose avant que ça devienne possible de l’utilisé, mais viendra le jour où une version Stable sortira.</p>
+<h4>Prix de l’application</h4>
+<p>Aucune idée à ce jour.</p>
+<h4>Amélioration</h4>
+<p>Aucune prévue à ce jour.</p>]]></content:encoded>
+      <author>Ixios</author>
+      <category>Test</category><category>MyPost</category>
+    </item>
+    <item>
+      <title>HopSeasonManager</title>
+      <link>https://mica2727.github.io/posts/hopseasonmanager</link>
+      <guid>https://mica2727.github.io/posts/hopseasonmanager</guid>
+      <updated>2026-12-02T00:00:00.000Z</updated>
+      <pubDate>2026-12-02T00:00:00.000Z</pubDate>
+      <description><![CDATA[Description détaillé de mon application HopSeasonManager]]></description>
+      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_DJGdb.png" alt="HopSeasonManager" style="width: 100%; height: auto; margin-bottom: 1em;" />
+<p>Bonjour à tous,</p>
+<p>Ici, je décris toutes les améliorations de l’application HopSeasonManager, son utilité,
+le pourquoi j’ai créé cette application, et un lien vers le téléchargement de celle-ci.</p>
+<h4>A quel besoin cette application répond-elle ?</h4>
+<p>J’ai prévu de développer cette application pour qu’elle réponds à une simple et unique question :
+Ou puis-je mettre les séries que j’ai déjà vue ? y mettre des commentaires ? ainsi que mes livres déjà vue, mes films vues ?
+Les sites en ligne de streaming vidéo ne vous permettent pas de savoir si vous avez déjà vu ou non, car au moment de la rotation des films ou séries
+toute trace de vue est supprimée.
+Cette application vous permez de garder le contrôle sur vos propres données et sur ce que vous avez déjà vue ou non.
+Et ainsi découvre si une suite existe, si tu as posté que tu as vue la saison 3, et qu’une 4 sort mais que tu es plus abonné à la série car ça fait des années
+que rien n’est sortie, tu peux ainsi te dire “oh j’en étais déjà à là”.</p>
+<h4>Pourquoi est-ce qu’elle est différente des autres, de quoi ce démarque t’elle ?</h4>
+<ul>
+<li>Vos données, toujours VOS données, aucune autre source possible.</li>
+<li>Aucun compte, aucune connexion, ça fonctionne sur votre pc directement.</li>
+<li>Vous aurez juste à entrer les données de vos séries et films préférés, tout est stocké sur votre pc dans une base de donnée que vous pouvez voir.</li>
+</ul>
+<h4>Comment ça fonctionne ?</h4>
+<p>C’est très facile, tu ajoutes une série, un lien vers une description, tu pourras poster des commentaires, la mettre en favoris, indiquer les sorties par toi même,
+l’application ne décide pas et ne prévois rien ça serait impossible et ça demanderait des requêtes vers des sites, ce qui est contraire à mes principes, car elle ne serait plus
+“sans connexion”, donc impossible.
+En fait voyez ça comme un journal de vos films, séries, mangas, livres, et tout ce qui peut se suivre.
+Vous pourrez aussi indiquer ou le voir, sur quel site de streaming, vous avez été voir, etc.</p>
+<h4>Comment elle a été créer ?</h4>
+<p>Elle n’a pas été créée à ce jour, il faut savoir qu’il existait déjà une ancienne version mais qui date beaucoup trop, j’ai donc décidé de le réécrire entièrement
+avec plus de fonctionnalité et pour répondre au monde moderne d’aujourd’hui.</p>
+<p>Pour savoir quand elle sera développer suffit de regarder ma <a href="./mypost">roadmap</a> et de suivre mon actualité.</p>
+<h4>Prix de l’application</h4>
+<p>Aucune idée à ce jour.</p>
+<h4>Amélioration</h4>
+<p>Aucune prévue à ce jour.</p>]]></content:encoded>
+      <author>Ixios</author>
+      <category>Test</category><category>MyPost</category>
+    </item>
+    <item>
+      <title>CrystalAnt</title>
+      <link>https://mica2727.github.io/posts/antcrystal</link>
+      <guid>https://mica2727.github.io/posts/antcrystal</guid>
+      <updated>2026-12-01T00:00:00.000Z</updated>
+      <pubDate>2026-12-01T00:00:00.000Z</pubDate>
+      <description><![CDATA[Explication brève de mon projet de nid de fourmis]]></description>
+      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_DJGdb.png" alt="CrystalAnt" style="width: 100%; height: auto; margin-bottom: 1em;" />
+<p>Bonjour à tous,</p>
+<p>Ici, je décris toutes les améliorations de mon projet AntCrystal</p>
+<h4>Pourquoi avoir créé un nouveau nid alors qu’il en existe déjà plein ?</h4>
+<p>Je crée des nids depuis des années, j’ai commencé à faire des nids en plâtre dans des pots de liégeois, c’était super mignon,
+mais je n’ai jamais vendu ce n’était que pour moi, et au fil des années, je me suis rendu compte que le plâtre fini à la poubelle,
+et qu’il faut recommencer sans cesse la même chose, et puis les impressions 3D n’existait pas avant, la seule façon d’avoir du totalement
+transparent, c’était de prendre des pots ou des boites déjà transparents et d’y mettre un nid en plâtre.
+Mais désormais la technologie permet de faire des nids beaucoup plus sophistiqués, et complexe.
+Depuis quelques années, je me concentre sur l’utilisation des nouveaux matériaux modernes, et des nouvelles technologies, et les résultats sont très
+prometteur, je ne peux rien vous révéler de plus, sachez juste que c’est un nid ultra modulaire.</p>
+<h4>En quoi est-ce différent des autres concrètement ?</h4>
+<p>C’est une nouvelle approche jamais utilisée, et jamais fait de cette façon, empilable à l’infini, sur les trois directions.
+De plus le nid est entièrement transparent, et difficilement cassable.
+Le nom exact, c’est : Nid 3D Modulaire Tri-Axial Fractal.
+L’ADC (Aire De Chasse des fourmis) aussi est construite dans la même idée, et d’autres modèles et idée seront conçu plus tard.
+Tous les modules s’assembleront ensemble.</p>
+<h4>Comment ça fonctionne ?</h4>
+<p>Chaque bloc s’encastre dans un autre pour former un nid, et chaque nid s’encastre dans un autre nid, ce qui permet d’avoir un nid
+entièrement modulaire, et comme vous le souhaitez, c’est vous qui construisez votre nid par rapport à mes modules, et mes blocs.</p>
+<h4>Comment elle a été créer ?</h4>
+<p>Je l’ai créé avant tout pour mes propres besoins, je n’ai pas forcément de place sur une table, mais parfois, on a plus de hauteur que de largeur,
+et les nids actuels ne sont pas adapté pour ça, ils sont souvent très volumineux et difficilement modulaire, ou les blocs modulaires ne le sont que partiellement.</p>
+<h4>Info</h4>
+<p>Le nid est en cours de tests depuis plusieurs semaines, et aucune mortalité n’a été détecté, j’ai donc trouvé une idée reproductible, je dois toute fois encore
+en faire des essayés et des tests avant une version commercialisée.</p>
+<h4>Prix</h4>
+<p>10€ par nid.
+20€ par ADC.
+5€ les extensions du nid.
+10€ les extensions d’ADC.</p>
+<h4>Bon à savoir</h4>
+<p>Les extensions ont besoin de la base pour pouvoir être embriquer dessus, une extension seul ne peut pas faire un nid ni une ADC complète, voyez plutôt ça comme un “pont”.</p>
+<h4>Amélioration</h4>
+<p>Description de toutes les améliorations apportées semaine après semaine
+Nouvelle amélioration prévue ? tu peux le voir sur la <a href="../mypost">RoadMap</a></p>
+<h4>Légendes</h4>
+<p>Toutes les tâches réalisées par rapport à leur identifiant au-dessus.</p>
+<ul>
+<li>✔️ = A été réalisé avec succès.</li>
+<li>⭕ = Partiellement réalisé, manque de temps et nécessitera une semaine de plus.</li>
+<li>❌ = Impossible a réalisé par soucis techniques, ou des erreurs se sont passés, nécessite beaucoup plus de semaines.</li>
+<li>⌛ = En cours de réalisation.</li>
+<li>💎 = Pas encore commencé.</li>
+</ul>
+<h4>Du 28 au 03 janvier 2027</h4>
+<table>
+<thead>
+<tr>
+<th>Tâches réalisés</th>
+<th>Fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Finir l’ADC sans exception. Après cette semaine effectué, le projet reprendras vers Mars due au froid.</td>
+<td>💎</td>
+</tr>
+</tbody>
+</table>
+<h4>Du 21 au 27 décembre 2026</h4>
+<table>
+<thead>
+<tr>
+<th>Tâches réalisés</th>
+<th>Fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fabrication et prototypage des prochains blocs à assembler pour enfin finalisé et finir l’ADC.</td>
+<td>💎</td>
+</tr>
+</tbody>
+</table>
+<h4>Du 14 au 20 décembre 2026</h4>
+<table>
+<thead>
+<tr>
+<th>Tâches réalisés</th>
+<th>Fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Traque des derniers millimètres de jonction, et d’assemblage, pour ne laisser aucun passage à des fourmis inférieur à 1mm de haut.</td>
+<td>💎</td>
+</tr>
+</tbody>
+</table>
+<h4>Du 07 au 13 décembre 2026</h4>
+<table>
+<thead>
+<tr>
+<th>Tâches réalisés</th>
+<th>Fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Traque des derniers millimètres de jonction, et d’assemblage, pour ne laisser aucun passage à des fourmis inférieur à 1mm de haut.</td>
+<td>💎</td>
+</tr>
+</tbody>
+</table>
+<h4>Du 16 au 22 novembre 2026</h4>
+<table>
+<thead>
+<tr>
+<th>Tâches réalisés</th>
+<th>Fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ajustements des derniers millimètres, et teste longue durée sur l’efficacité et l’avenir du projet.</td>
+<td>✔️</td>
+</tr>
+</tbody>
+</table>]]></content:encoded>
+      <author>Ixios</author>
+      <category>Test</category><category>MyPost</category>
+    </item>
+    <item>
+      <title>Fééria Evolved</title>
+      <link>https://mica2727.github.io/posts/feeriaevolved</link>
+      <guid>https://mica2727.github.io/posts/feeriaevolved</guid>
+      <updated>2026-12-01T00:00:00.000Z</updated>
+      <pubDate>2026-12-01T00:00:00.000Z</pubDate>
+      <description><![CDATA[Description détaillé de mon jeu]]></description>
+      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_DJGdb.png" alt="Fééria Evolved" style="width: 100%; height: auto; margin-bottom: 1em;" />
+<p>Bonjour à tous,</p>
+<p>Ici, je décris toutes les améliorations de l’application HopCalorie, son utilité,
+le pourquoi j’ai créé cette application, et un lien vers le téléchargement de celle-ci.</p>
+<h4>Pourquoi avoir créé cette application ?</h4>
+<p>Sa vient d’une simple question, un simple besoin… Comment savoir ce que l’on mange et comment mieux manger ?
+peut être que la plupart des gens le savent et d’autres non, mais j’avais besoin d’une application qui montre le nombre de calorie
+ingéré dans la journée, sans être sur une plateforme propriétaire qui garde mes données dans le cloud dont je ne suis pas sur à 100%
+de ce qui vont en faire, j’ai donc développé cette application dans ce but précis, mais finalement elle a grossit et elle est devenue
+bien plus pratique et diversifié que prévu.</p>
+<h4>Pourquoi est-ce qu’elle est différente des autres, de quoi ce démarque t’elle ?</h4>
+<ul>
+<li>Vos données, toujours VOS données, aucune autre source possible.</li>
+<li>Aucun compte, aucune connexion, ça fonctionne sur votre pc directement.</li>
+<li>Vous entrez vos données (prix, quantité, kcal) et vous indiquez chaque fois ce que vous mangez et la quantité.</li>
+<li>Aucun “vous faites bien” ou “vous faites mal” mon appli’ affiche juste vos propres stats rien de plus.</li>
+</ul>
+<h4>Comment ça fonctionne ?</h4>
+<p>Vous avez juste à l’utiliser tous les jours et remplir des repas, ainsi que vos activités (avec HopCalorieGPS), vous pouvez connaitre
+statistiquement vos dépenses et vos repas chaque jour, cela peut aider pour comprendre comment mieux manger, et ce qui va ou ne va pas
+mon appli ne prétends pas faire de miracle, elle affiche juste vos propres données que vous lui indiquer, elle n’essaie pas de deviner.</p>
+<h4>Comment elle a été créer ?</h4>
+<p>Je vais surement faire du copier collé venant de mon application HopCalorieGPS, parce qu’elle a été développé en même temps…</p>
+<p>J’ai créé cette application pour moi même avant tout, donc elle a été testé constamment durant l’été, en pleine canicule, et même l’automne, l’hiver
+pour noter chaque souci qui pourrait survenir, et corriger une grande majorité des bugs rencontrés, je ne sais pas s’ils sont tous couverts, je n’aurais pas
+la prétention de dire qu’ils sont tous corrigés.</p>
+<p>Si toutes fois, vous rencontrez des bugs, je mettrai un support à votre disposition pour que je puisse les connaitre, et apporter des mises à jour.</p>
+<h4>Prix de l’application</h4>
+<p>Je n’ai pas encore déterminé de prix pour cette application mais vu le temps qu’elle m’a demandé à la concevoir et toutes ses sorties répétées pour tester le GPS et les différents
+cas possible, c’est sûr que ce ne sera pas gratuit.</p>
+<p>Je peux toute fois m’avancer sur un prix autour de 30e.</p>
+<h4>Amélioration</h4>
+<p>Description de toutes les améliorations apportées semaine après semaine
+Nouvelle amélioration prévue ? tu peux le voir sur la <a href="../mypost">RoadMap</a></p>
+<h4>Légendes</h4>
+<p>Toutes les tâches réalisées par rapport à leur identifiant au-dessus.</p>
+<ul>
+<li>✔️ = A été réalisé avec succès.</li>
+<li>⭕ = Partiellement réalisé, manque de temps et nécessitera une semaine de plus.</li>
+<li>❌ = Impossible a réalisé par soucis techniques, ou des erreurs se sont passés, nécessite beaucoup plus de semaines.</li>
+<li>⌛ = En cours de réalisation.</li>
+<li>💎 = Pas encore commencé.</li>
+</ul>
+<h4>Du 04 au 10 janvier 2027</h4>
+<table>
+<thead>
+<tr>
+<th>Tâches réalisés</th>
+<th>Fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Continuer sur la classe SharedSettings pour partager des données modulaires entre plusieurs projets Godot à assembler à la fin.</td>
+<td>💎️</td>
+</tr>
+</tbody>
+</table>
+<h4>Du 09 au 15 novembre 2026</h4>
+<table>
+<thead>
+<tr>
+<th>Tâches réalisés</th>
+<th>Fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Augmentation de mes compétences sur l’apprentissage, et la création de shader.</td>
+<td>✔️</td>
+</tr>
+</tbody>
+</table>]]></content:encoded>
+      <author>Ixios</author>
+      <category>Test</category><category>MyPost</category>
+    </item>
+    <item>
+      <title>HopCalorie</title>
+      <link>https://mica2727.github.io/posts/hopcalorie</link>
+      <guid>https://mica2727.github.io/posts/hopcalorie</guid>
+      <updated>2026-12-01T00:00:00.000Z</updated>
+      <pubDate>2026-12-01T00:00:00.000Z</pubDate>
+      <description><![CDATA[Description détaillé de mon application HopCalorie]]></description>
+      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_DJGdb.png" alt="HopCalorie" style="width: 100%; height: auto; margin-bottom: 1em;" />
+<p>Bonjour à tous,</p>
+<p>Ici, je décris toutes les améliorations de l’application HopCalorie, son utilité,
+le pourquoi j’ai créé cette application, et un lien vers le téléchargement de celle-ci.</p>
+<h4>Pourquoi avoir créé cette application ?</h4>
+<p>Sa vient d’une simple question, un simple besoin… Comment savoir ce que l’on mange et comment mieux manger ?
+peut être que la plupart des gens le savent et d’autres non, mais j’avais besoin d’une application qui montre le nombre de calorie
+ingéré dans la journée, sans être sur une plateforme propriétaire qui garde mes données dans le cloud dont je ne suis pas sur à 100%
+de ce qui vont en faire, j’ai donc développé cette application dans ce but précis, mais finalement elle a grossit et elle est devenue
+bien plus pratique et diversifié que prévu.</p>
+<h4>Pourquoi est-ce qu’elle est différente des autres, de quoi ce démarque t’elle ?</h4>
+<ul>
+<li>Vos données, toujours VOS données, aucune autre source possible.</li>
+<li>Aucun compte, aucune connexion, ça fonctionne sur votre pc directement.</li>
+<li>Vous entrez vos données (prix, quantité, kcal) et vous indiquez chaque fois ce que vous mangez et la quantité.</li>
+<li>Aucun “vous faites bien” ou “vous faites mal” mon appli’ affiche juste vos propres stats rien de plus.</li>
+</ul>
+<h4>Comment ça fonctionne ?</h4>
+<p>Vous avez juste à l’utiliser tous les jours et remplir des repas, ainsi que vos activités (avec HopCalorieGPS), vous pouvez connaitre
+statistiquement vos dépenses et vos repas chaque jour, cela peut aider pour comprendre comment mieux manger, et ce qui va ou ne va pas
+mon appli ne prétends pas faire de miracle, elle affiche juste vos propres données que vous lui indiquer, elle n’essaie pas de deviner.</p>
+<h4>Comment elle a été créer ?</h4>
+<p>Je vais surement faire du copier collé venant de mon application HopCalorieGPS, parce qu’elle a été développé en même temps…</p>
+<p>J’ai créé cette application pour moi même avant tout, donc elle a été testé constamment durant l’été, en pleine canicule, et même l’automne, l’hiver
+pour noter chaque souci qui pourrait survenir, et corriger une grande majorité des bugs rencontrés, je ne sais pas s’ils sont tous couverts, je n’aurais pas
+la prétention de dire qu’ils sont tous corrigés.</p>
+<p>Si toutes fois, vous rencontrez des bugs, je mettrai un support à votre disposition pour que je puisse les connaitre, et apporter des mises à jour.</p>
+<h4>Prix de l’application</h4>
+<p>Je n’ai pas encore déterminé de prix pour cette application mais vu le temps qu’elle m’a demandé à la concevoir et toutes ses sorties répétées pour tester le GPS et les différents
+cas possible, c’est sûr que ce ne sera pas gratuit.</p>
+<p>Je peux toute fois m’avancer sur un prix autour de 30e.</p>]]></content:encoded>
+      <author>Ixios</author>
+      <category>Test</category><category>MyPost</category>
+    </item>
+    <item>
+      <title>HopCalorieGPS</title>
+      <link>https://mica2727.github.io/posts/hopcaloriegps</link>
+      <guid>https://mica2727.github.io/posts/hopcaloriegps</guid>
+      <updated>2026-12-01T00:00:00.000Z</updated>
+      <pubDate>2026-12-01T00:00:00.000Z</pubDate>
+      <description><![CDATA[Description détaillé de mon application HopCalorieGPS]]></description>
+      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_DJGdb.png" alt="HopCalorieGPS" style="width: 100%; height: auto; margin-bottom: 1em;" />
+<p>Bonjour à tous,</p>
+<p>Ici, je décris toutes les améliorations de l’application HopCalorieGPS, son utilité,
+le pourquoi j’ai créé cette application, et un lien vers le téléchargement de celle-ci.</p>
+<h4>Pourquoi avoir créé cette application ?</h4>
+<p>Remontons à l’origine, j’avais acheté une montre sans cité de marque qui vous offre les calories,
+et pleins de chose de ce genre, une montre fitness, mais je me suis rendu compte qu’elle ne prenait pas
+les altitudes, que je ne pouvais pas réutiliser ses données, que je ne pouvais pas les personnalisés,
+et surtout, c’est arrivé après la création de mon application HopCalorie, j’avais donc besoin de récupérer le format GPX,
+même si ce format pouvait être récupéré, la montre était lié au téléphone, et même pire, elle devait constamment ce connecté à l’application,
+pour une montre soit disant fonctionnant sans téléphone, c’était de trop, alors j’ai décidé de créer cette application.</p>
+<h4>Pourquoi est-ce qu’elle est différente des autres, de quoi ce démarque t’elle ?</h4>
+<ul>
+<li>Elle est différente parce qu’elle contient toutes les données nécessaires à vos sorties.</li>
+<li>Elle ne gère que la marche, la course, et le vélo, pour le moment.</li>
+<li>Vous pouvez créer vos propres itinéraires directement dans l’application, suffit de faire un tour, l’application enregistre les données,
+puis ensuite convertis ta sortie comme un modèle réutilisable, et voilà tu viens de créer un itinéraire.</li>
+<li>Vous indiquerez aussi le type de terrain rencontré, ce qui aide à ajuster vos calories dépensées au lieu d’une application qui devine.</li>
+<li>Dans un futur proche avec la sortie de HopMapEditor (pour ceux ayant un pc), vous pourrez créer vos propres itinéraires, les exporter, et les
+importer dans cette application.</li>
+<li>Vos données ne sortent jamais de l’application, il n’y a pas de compte à créer, vous pouvez d’ailleurs voir toutes vos données dans le dossier “Téléchargements”
+de votre smartphone.</li>
+<li>Il y a aussi un lecteur MP3 intégré, suffit de mettre les musiques sous format MP3, dans son dossier “Music” à la racine de son smartphone.</li>
+</ul>
+<h4>Comment ça fonctionne ?</h4>
+<ul>
+<li>HopCalorieGPS est conçu comme une application locale et souveraine. Après le téléchargement initial des données (environ 20 à 25 Go pour un département), l’application fonctionne entièrement hors ligne.</li>
+<li>Les données utilisées proviennent principalement de sources publiques françaises, notamment data.gouv.fr et l’IGN.</li>
+<li>Les données altimétriques sont issues du LiDAR HD de l’IGN. Elles sont ensuite recompressées et converties dans un format optimisé pour être intégrées à l’application.</li>
+<li>Les cartes affichées dans FlutterMap sont générées manuellement sous QGIS à partir de données géographiques de la BD TOPO de l’IGN.</li>
+<li>Les informations relatives aux lieux-dits, communes et départements proviennent également de la BD TOPO.</li>
+<li>L’ensemble de ces données est ensuite converti dans des formats binaires optimisés afin de faciliter leur distribution et de réduire l’espace de stockage utilisé sur l’appareil.</li>
+</ul>
+<p>Sources des données : IGN (BD TOPO®, LiDAR HD) et données publiques diffusées sous Licence Ouverte Etalab. Les données ont été transformées et optimisées pour une utilisation hors ligne dans l’application.</p>
+<p>Licence Ouverte Etalab : <a href="https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf" rel="noopener noreferrer" target="_blank">https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf</a></p>
+<h4>Comment elle a été créer ?</h4>
+<p>J’ai créé cette application pour moi même avant tout, donc elle a été testé constamment durant l’été, en pleine canicule, et même l’automne, l’hiver
+pour noter chaque souci qui pourrait survenir, et corriger une grande majorité des bugs rencontrés, je ne sais pas s’ils sont tous couverts, je n’aurais pas
+la prétention de dire qu’ils sont tous corrigés, mais depuis quelques sorties, je n’en ai plus.</p>
+<p>Si toutes fois, vous rencontrez des bugs, je mettrai un support à votre disposition pour que je puisse les connaitre, et apporter des mises à jour.</p>
+<h4>Prix de l’application</h4>
+<p>Je n’ai pas encore déterminé de prix pour cette application mais vu le temps qu’elle m’a demandé à la concevoir et toutes ses sorties répétés pour tester le GPS et les différents
+cas possible, c’est sûr que ce ne sera pas gratuit.</p>
+<p>Je peux toute fois m’avancer sur un prix autour de 30e.</p>
+<h4>Amélioration</h4>
+<p>Description de toutes les améliorations apportées semaine après semaine
+Nouvelle amélioration prévue ? tu peux le voir sur la <a href="../mypost">RoadMap</a></p>
+<h4>Légendes</h4>
+<p>Toutes les tâches réalisées par rapport à leur identifiant au-dessus.</p>
+<ul>
+<li>✔️ = A été réalisé avec succès.</li>
+<li>⭕ = Partiellement réalisé, manque de temps et nécessitera une semaine de plus.</li>
+<li>❌ = Impossible a réalisé par soucis techniques, ou des erreurs se sont passés, nécessite beaucoup plus de semaines.</li>
+<li>⌛ = En cours de réalisation.</li>
+<li>💎 = Pas encore commencé.</li>
+</ul>
+<h4>Du 11 au 17 janvier 2027</h4>
+<table>
+<thead>
+<tr>
+<th>Tâches réalisés</th>
+<th>Fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Simplification de la distribution des données des tuiles répertorier X/Y/Z sous forme d’un seul et unique package. Continuer à empaqueter tous les autres départements.</td>
+<td>✔️</td>
+</tr>
+</tbody>
+</table>
+<h4>Du 23 au 29 novembre 2026</h4>
+<table>
+<thead>
+<tr>
+<th>Tâches réalisés</th>
+<th>Fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Simplification de la distribution des données sous forme de package, et installation du nouveau système.</td>
+<td>✔️</td>
+</tr>
+</tbody>
+</table>]]></content:encoded>
+      <author>Ixios</author>
+      <category>Test</category><category>MyPost</category>
+    </item>
+    <item>
+      <title>HopMapEditor</title>
+      <link>https://mica2727.github.io/posts/hopcashplan</link>
+      <guid>https://mica2727.github.io/posts/hopcashplan</guid>
+      <updated>2026-12-01T00:00:00.000Z</updated>
+      <pubDate>2026-12-01T00:00:00.000Z</pubDate>
+      <description><![CDATA[Description détaillé de mon application HopMapEditor]]></description>
+      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_DJGdb.png" alt="HopMapEditor" style="width: 100%; height: auto; margin-bottom: 1em;" />
+<p>Bonjour à tous,</p>
+<p>Ici, je décris toutes les améliorations de l’application HopCalorie, son utilité,
+le pourquoi j’ai créé cette application, et un lien vers le téléchargement de celle-ci.</p>
+<h4>Pourquoi avoir créé cette application ?</h4>
+<ul>
+<li>Pour ne dépendre d’aucune application existante qui récupère des données personnelles et les utilise à des fins commerciales.</li>
+<li>Cette application incorpore toutes les données nécessaires à son utilisation et n’utilise pas de compte, ni de connexion.</li>
+<li>Une application souveraine et locale.</li>
+</ul>
+<h4>Pourquoi est-ce qu’elle est différente des autres, de quoi ce démarque t’elle ?</h4>
+<ul>
+<li>Vos données, toujours VOS données, aucune autre source possible.</li>
+<li>Aucun compte, aucune connexion, ça fonctionne sur votre pc directement.</li>
+<li>Tu as juste à appuyer sur une route et sur une autre route et il trace un itinéraire.</li>
+</ul>
+<p>(Attention, je ne prétends pas du tout faire mieux que les autres algorithmes existants, c’est juste une alternative locale et souveraine)</p>
+<h4>Comment ça fonctionne ?</h4>
+<p>C’est très simple, tu as une carte avec seulement les routes, et tu cliques entre deux routes ça calcule automatiquement l’itinéraire.</p>
+<h4>Comment elle a été créer ?</h4>
+<p>Avec passion! Elle n’est pas terminée pour le moment, et ce n’est pas prévue d’y retravailler ses prochaines semaines.
+Il reste beaucoup de chose avant que ça devienne possible de l’utilisé, mais viendra le jour où une version Stable sortira.</p>
+<h4>Prix de l’application</h4>
+<p>Aucune idée à ce jour.</p>
+<h4>Amélioration</h4>
+<p>Aucune prévue à ce jour.</p>]]></content:encoded>
+      <author>Ixios</author>
+      <category>Test</category><category>MyPost</category>
+    </item>
+    <item>
+      <title>Portfolio</title>
+      <link>https://mica2727.github.io/posts/portfolio</link>
+      <guid>https://mica2727.github.io/posts/portfolio</guid>
+      <updated>2026-12-01T00:00:00.000Z</updated>
+      <pubDate>2026-12-01T00:00:00.000Z</pubDate>
+      <description><![CDATA[Description de ce site, amélioration par rapport au thème original etc.]]></description>
+      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_DJGdb.png" alt="Portfolio" style="width: 100%; height: auto; margin-bottom: 1em;" />
+<p>Bonjour à tous,</p>
+<p>Ici, je décris toutes les modifications apportées au thème LitosOS que j’utilise ici même avec Astro.
+Ainsi que tout ce que j’ai fais sur ce thème, vous pouvez donc suivre les améliorations entre les postes.
+Le but est de répertorier tous les changements, ainsi que d’expliquer l’utilisation de ce site et pourquoi l’avoir créé.</p>
+<p>Vous pouvez changer la couleur du thème en appuyant sur l’icône en forme d’écran de pc en haut à droite, pour basculer d’un thème clair, ou foncé au choix.</p>
+<p>Pour ceux qui ne savent pas un Portfolio décrit tous les projets de vie de l’utilisateur, une vitrine de sa vie.</p>
+<h4>Amélioration</h4>
+<p>Description de toutes les améliorations apportées semaine après semaine
+Nouvelle amélioration prévue ? tu peux le voir sur la <a href="../mypost">RoadMap</a></p>
+<h4>Légendes</h4>
+<p>Toutes les tâches réalisées par rapport à leur identifiant au-dessus.</p>
+<ul>
+<li>✔️ = A été réalisé avec succès.</li>
+<li>⭕ = Partiellement réalisé, manque de temps et nécessitera une semaine de plus.</li>
+<li>❌ = Impossible a réalisé par soucis techniques, ou des erreurs se sont passés, nécessite beaucoup plus de semaines.</li>
+<li>⌛ = En cours de réalisation.</li>
+<li>💎 = Pas encore commencé.</li>
+</ul>
+<p>Création des pages sur mes projets (la page actuel) ainsi qu’une roadmap, et des articles annexes plus détaillées.</p>
+<h4>Du 30 au 06 décembre 2026 (et avant)</h4>
+<table>
+<thead>
+<tr>
+<th>Tâches réalisés</th>
+<th>Fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ajout des photos de l’application HopCalorie.</td>
+<td>✔️</td>
+</tr>
+<tr>
+<td>Ajout des photos de l’application HopMapEditor.</td>
+<td>✔️</td>
+</tr>
+<tr>
+<td>Ajout des photos de l’application HopCashPlan.</td>
+<td>✔️</td>
+</tr>
+<tr>
+<td>Création des pages sur mes projets (la page actuel) ainsi qu’une roadmap, et des articles annexes plus détaillées.</td>
+<td>✔️</td>
+</tr>
+<tr>
+<td>Suppression de la transformation des images via le plugin Sharp, qui donne que des fausses URLS.</td>
+<td>✔️</td>
+</tr>
+<tr>
+<td>Le logo s’affiche désormais correctement sur le site.</td>
+<td>✔️</td>
+</tr>
+<tr>
+<td>Traduction de certains éléments du site en français (Last Post, Previous Post, et d’autres.)</td>
+<td>✔️</td>
+</tr>
+<tr>
+<td>Edition de l’article “Ma RoadMap”.</td>
+<td>✔️</td>
+</tr>
+<tr>
+<td>Création de plusieurs articles liés aux projets :</td>
+<td>✔️</td>
+</tr>
+<tr>
+<td>0. <a href="./hopcaloriegps">HopCalorieGPS</a></td>
+<td>✔️</td>
+</tr>
+<tr>
+<td>1. <a href="./hopcalorie">HopCalorie</a></td>
+<td>✔️</td>
+</tr>
+<tr>
+<td>2. <a href="./hopmapeditor">HopMapEditor</a></td>
+<td>✔️</td>
+</tr>
+<tr>
+<td>3. <a href="./portfolio">PortFolio</a></td>
+<td>✔️</td>
+</tr>
+<tr>
+<td>4. <a href="./crystalant">CrystalAnt</a></td>
+<td>✔️</td>
+</tr>
+<tr>
+<td>5. <a href="./feeriaevolved">Fééria Evolved</a></td>
+<td>✔️</td>
+</tr>
+<tr>
+<td>6. <a href="./hopcashplan">HopCashPlan</a></td>
+<td>✔️</td>
+</tr>
+<tr>
+<td>Ajout des projets dans le menu “Projets”.</td>
+<td>✔️</td>
+</tr>
+<tr>
+<td>Traduction de la page “Photos”.</td>
+<td>✔️</td>
+</tr>
+</tbody>
+</table>]]></content:encoded>
+      <author>Ixios</author>
+      <category>Test</category><category>MyPost</category>
+    </item>
     <item>
       <title>Ma roadmap</title>
       <link>https://mica2727.github.io/posts/mypost</link>
@@ -21,189 +598,172 @@
       <updated>2026-10-10T00:00:00.000Z</updated>
       <pubDate>2026-10-10T00:00:00.000Z</pubDate>
       <description><![CDATA[Description de mes tâches semaines après semaine, sur l avancement de tous mes projets.]]></description>
-      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_Z1UoMh2.webp" alt="Ma roadmap" style="width: 100%; height: auto; margin-bottom: 1em;" />
-<p>Je n’ai jamais osé posté quoique ce soit de tout ce que je fais depuis des années, par peur, mais il est temps de changer tout celà
-désormais vous verrez les avancés de tous mes projets, sans toute fois dévoilé quoique ce soit de technique.</p>
-<p>J’utilise l’IA dans un but de cohérance de mes projets, elle ne génère pas de code pour moi je m’y refuse,
-Je ne sais pas vous, mais si une IA génère du code, ce n’est pas le votre, il faut en plus l’analyser, et
-si vous générer un projet entier à coup sur, il sera raté, car elle est incapable de le continuer, d’autant plus si il est énorme,
-elle finit par perdre le fil. Et pour le debugguer, vous serez obligé de tout supprimer.</p>
+      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_DJGdb.png" alt="Ma roadmap" style="width: 100%; height: auto; margin-bottom: 1em;" />
+<p>Je n’ai jamais osé poster quoique ce soit de tout ce que je fais depuis des années, par peur, mais il est temps de changer tout celà
+désormais, vous verrez les avancées de tous mes projets, sans toute fois dévoilé quoique ce soit de technique.</p>
+<p>J’utilise l’IA dans un but de cohérence de mes projets, elle ne génère pas de code pour moi je m’y refuse.
+Je ne sais pas vous, mais si une IA génère du code, ce n’est pas le vôtre, il faut en plus l’analyser, et
+si vous générez un projet entier à coup sûr, il sera raté, car elle est incapable de le continuer, d’autant plus s’il est énorme,
+elle finit par perdre le fil. Et pour le debugger, vous serez obligé de tout supprimer.</p>
 <p>Mais l’IA est très utile en complément de notre code, pour corriger des erreurs, ou des suggestions d’amélioration,
 c’est un assistant de développement, et non pas le créateur du projet.</p>
-<p>Les outils et langage utilisés pour chaque projet.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Projet</th><th>Plateforme</th><th>Techno/Apps/Logiciels</th><th>Langage</th></tr></thead><tbody><tr><td>Fééria Evolved</td><td>Windows</td><td>Godot</td><td>C#</td></tr><tr><td>CrystalAnt</td><td>Aucune</td><td>Blender</td><td>Aucun</td></tr><tr><td>HopCalorieGPS</td><td>Android</td><td>Flutter</td><td>Kotlin/Dart</td></tr><tr><td>HopCalorie</td><td>Web</td><td>Node/Vue/Electron</td><td>TypeScript</td></tr><tr><td>PortFolio (ici)</td><td>Web</td><td>Astro</td><td>TypeScript/Mdx</td></tr></tbody></table>
-<p>RoadMap des projets semaines après semaines (plus de détails plus bas)</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Projet</th><th>Période</th><th>ID</th></tr></thead><tbody><tr><td>Fééria Evolved</td><td>du 09 au 15 novembre 2026</td><td>000</td></tr><tr><td>CrystalAnt</td><td>du 16 au 22 novembre 2026</td><td>001</td></tr><tr><td>HopCalorieGPS</td><td>du 23 au 29 novembre 2026</td><td>002</td></tr><tr><td>PortFolio (ici)</td><td>du 30 au 06 décembre 2026</td><td>003</td></tr><tr><td>CrystalAnt</td><td>du 07 au 13 décembre 2026</td><td>004</td></tr><tr><td>CrystalAnt</td><td>du 14 au 20 décembre 2026</td><td>005</td></tr><tr><td>CrystalAnt</td><td>du 21 au 27 décembre 2026</td><td>006</td></tr><tr><td>CrystalAnt</td><td>du 28 au 03 janvier 2027</td><td>007</td></tr><tr><td>Fééria Evolved</td><td>du 04 au 10 janvier 2027</td><td>008</td></tr><tr><td>HopCalorieGPS</td><td>du 11 au 17 janvier 2027</td><td>009</td></tr></tbody></table>
-<p>Toutes les tâches réalisées par rapport à leur identifiant au-dessus.</p>
+<h3>Les outils et langage utilisés pour chaque projet.</h3>
+<table>
+<thead>
+<tr>
+<th>Projet</th>
+<th>Plateforme</th>
+<th>Techno/Apps/Logiciels</th>
+<th>Langage</th>
+<th>Description brève</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fééria Evolved</td>
+<td>Windows</td>
+<td>Godot</td>
+<td>C#</td>
+<td>Jeu solo plateforme 3d scrolling</td>
+<td>En développement</td>
+</tr>
+<tr>
+<td>CrystalAnt</td>
+<td>Aucune</td>
+<td>Blender</td>
+<td>Aucun</td>
+<td>Nid de fourmis entièrement transparent</td>
+<td>Prototypage</td>
+</tr>
+<tr>
+<td>HopCalorieGPS</td>
+<td>Android</td>
+<td>Flutter</td>
+<td>Kotlin/Dart</td>
+<td>Application GPS de suivi des calories, ainsi que des trajets, souverain et local, aucun compte</td>
+<td>Pre-Release</td>
+</tr>
+<tr>
+<td>HopCalorie</td>
+<td>Web</td>
+<td>Node/Vue/Electron</td>
+<td>TypeScript</td>
+<td>Application de suivi des calories ingéré, suivi de l’inventaire de ses courses, du poids et bien plus, souverain et local, aucun compte</td>
+<td>Pre-Release</td>
+</tr>
+<tr>
+<td>PortFolio (ici)</td>
+<td>Web</td>
+<td>Astro</td>
+<td>TypeScript/Mdx</td>
+<td>Site web de description, de présentation, et de suivi de tous mes projets.</td>
+<td>Stable</td>
+</tr>
+<tr>
+<td>HopMapEditor</td>
+<td>Windows</td>
+<td>Godot</td>
+<td>C#</td>
+<td>Application de création d’itinéraire sans connexion avec exportation pour HopCalorieGPS, local et souverain, sans aucun compte.</td>
+<td>En développement</td>
+</tr>
+<tr>
+<td>HopCashPlan</td>
+<td>Web</td>
+<td>Astro</td>
+<td>TypeScript</td>
+<td>Application de gestion de budget basé sur le passé, et non pas sur la prédiction du futur comme la plupart des applications</td>
+<td>Pre-Release</td>
+</tr>
+</tbody>
+</table>
+<h3>Application prévue dans le futur</h3>
+<table>
+<thead>
+<tr>
+<th>Projet</th>
+<th>Plateforme</th>
+<th>Techno/Apps/Logiciels</th>
+<th>Langage</th>
+<th>Description brève</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HopSeasonManager</td>
+<td>Web</td>
+<td>Astro</td>
+<td>TypeScript</td>
+<td>Gestion des séries, livres, mangas, et autres déjà vue, pratique pour s’y retrouver.</td>
+<td>En projet</td>
+</tr>
+</tbody>
+</table>
+<h3>RoadMap des projets semaines après semaines</h3>
+<table>
+<thead>
+<tr>
+<th>Projet</th>
+<th>Période</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HopCalorieGPS</td>
+<td>du 11 au 17 janvier 2027</td>
+</tr>
+<tr>
+<td>Fééria Evolved</td>
+<td>du 04 au 10 janvier 2027</td>
+</tr>
+<tr>
+<td>CrystalAnt</td>
+<td>du 28 au 03 janvier 2027</td>
+</tr>
+<tr>
+<td>CrystalAnt</td>
+<td>du 21 au 27 décembre 2026</td>
+</tr>
+<tr>
+<td>CrystalAnt</td>
+<td>du 14 au 20 décembre 2026</td>
+</tr>
+<tr>
+<td>CrystalAnt</td>
+<td>du 07 au 13 décembre 2026</td>
+</tr>
+<tr>
+<td>PortFolio (ici)</td>
+<td>du 30 au 06 décembre 2026</td>
+</tr>
+<tr>
+<td>HopCalorieGPS</td>
+<td>du 23 au 29 novembre 2026</td>
+</tr>
+<tr>
+<td>CrystalAnt</td>
+<td>du 16 au 22 novembre 2026</td>
+</tr>
+<tr>
+<td>Fééria Evolved</td>
+<td>du 09 au 15 novembre 2026</td>
+</tr>
+</tbody>
+</table>
+<p>Pour voir toutes les tâches réalisées, merci d’aller sur la page associée</p>
 <ul>
-<li>✔️ = A été réalisé avec succès.</li>
-<li>⭕ = Partiellement réalisé, manque de temps et nécessitera une semaine de plus.</li>
-<li>❌ = Impossible a réalisé par soucis techniques, ou des erreurs se sont passés, nécessite beaucoup d’autre semaine.</li>
-<li>⌛ = En cours de réalisation.</li>
-<li>💎 = Pas encore commencé.</li>
+<li>Fééria Evolved : <a href="./feeriaevolved">Clique ici</a></li>
+<li>CrystalAnt : <a href="./antcrystal">Clique ici</a></li>
+<li>HopCalorieGPS : <a href="./hopcaloriegps">Clique ici</a></li>
+<li>HopCalorie : <a href="./hopcalorie">Clique ici</a></li>
+<li>HopMapEditor : <a href="./hopmapeditor">Clique ici</a></li>
+<li>HopSeasonManager : <a href="./hopseasonmanager">Clique ici</a></li>
+<li>HopCashPlan : <a href="./hopcashplan">Clique ici</a></li>
 </ul>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>ID</th><th>Tâches réalisés</th><th>Fait</th></tr></thead><tbody><tr><td>000</td><td>Augmentation de mes compétences sur l’apprentissage, et la création de shader.</td><td>✔️</td></tr><tr><td>001</td><td>Ajustements des derniers millimètres, et teste longue durée sur l’efficacité et l’avenir du projet.</td><td>✔️</td></tr><tr><td>002</td><td>Simplification de la distribution des données sous forme de package, et installation du nouveau système.</td><td>✔️</td></tr><tr><td>003</td><td>Création des pages sur mes projets (la page actuel) ainsi qu’une roadmap, et des articles annexes plus détaillées.</td><td>⌛</td></tr><tr><td>004</td><td>Traque des derniers millimètres de jonction, et d’assemblage, pour ne laisser aucun passage à des fourmis inférieur à 1mm de haut.</td><td>💎</td></tr><tr><td>005</td><td>Suite du 004.</td><td>💎</td></tr><tr><td>006</td><td>Fabrication et prototypage des prochains blocs à assembler pour enfin finalisé et finir l’ADC.</td><td>💎</td></tr><tr><td>007</td><td>Finir l’ADC sans exception. Après cette semaine effectué, le projet reprendras vers Mars due au froid.</td><td>💎</td></tr><tr><td>008</td><td>Continuer sur la classe SharedSettings pour partager des données modulaires entre plusieurs projets Godot à assembler à la fin.</td><td>💎</td></tr><tr><td>009</td><td>Simplification de la distribution des données des tuiles répertorier X/Y/Z sous forme d’un seul et unique package. Continuer à empaqueter tous les autres départements.</td><td>💎</td></tr></tbody></table>
+<h3>Autres</h3>
+<p>Vous trouverez plus de détails dans la page <a href="../../projects">Projets</a>.</p>
 <p>Vous pouvez aussi me suivre directement sur mon github, ce lien affiche le dépot actuel du site.
 ça vous donne aussi mon github pour suivre les commits effectués chaque semaine.</p>
 <div>
@@ -247,7 +807,7 @@ c’est un assistant de développement, et non pas le créateur du projet.</p>
 </a>
 
               </div>
-<p>Edité le 30.11.26</p>]]></content:encoded>
+<p>Edité le 02.12.26</p>]]></content:encoded>
       <author>Ixios</author>
       <category>Test</category><category>MyPost</category>
     </item>
@@ -258,7 +818,7 @@ c’est un assistant de développement, et non pas le créateur du projet.</p>
       <updated>2025-08-15T00:00:00.000Z</updated>
       <pubDate>2025-08-15T00:00:00.000Z</pubDate>
       <description><![CDATA[Quick start for the Litos theme: prerequisites, fork-or-template setup, and next steps.]]></description>
-      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.7-E_J0u9_Z19SPhO.webp" alt="How to get started with this theme" style="width: 100%; height: auto; margin-bottom: 1em;" />
+      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.7-E_J0u9_Z1u4lLV.png" alt="How to get started with this theme" style="width: 100%; height: auto; margin-bottom: 1em;" />
 <p>This theme was developed during my free time, and the documentation may not be comprehensive enough, but I will try my best to explain it.</p>
 <h3>Prerequisite</h3>
 <p>Before starting, ensure you have the following tools installed in your development environment:</p>
@@ -305,7 +865,7 @@ git merge upstream/main --no-edit
       <updated>2025-08-14T00:00:00.000Z</updated>
       <pubDate>2025-08-14T00:00:00.000Z</pubDate>
       <description><![CDATA[Configure Readme page modules (site, header/footer links, social, GitHub, skills) with field docs and examples.]]></description>
-      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.DMtFtdkY_ZeJxeL.webp" alt="Readme Page Config" style="width: 100%; height: auto; margin-bottom: 1em;" />
+      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.DMtFtdkY_DcbhQ.png" alt="Readme Page Config" style="width: 100%; height: auto; margin-bottom: 1em;" />
 <p>The following files are compatible with this document:</p>
 <ul>
 <li><code>src/pages/index.astro</code> - readme page.</li>
@@ -324,44 +884,44 @@ git merge upstream/main --no-edit
   ogImage: '/og-image.jpg',
 }
 </code></pre>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>title</td><td>The title of the site.</td></tr><tr><td>description</td><td>The description of the site.</td></tr><tr><td>website</td><td>Your final, deployed URL. Astro uses this full URL to generate your sitemap and canonical URLs in your final build. It is strongly recommended that you set this configuration to get the most out of Astro.</td></tr><tr><td>lang</td><td>The lang global attribute helps define the language of an element.</td></tr><tr><td>base</td><td>The base path to deploy to. Astro will use this path as the root for your pages and assets both in development and in production build. <br /> When you set it to <code>/docs</code>, astro dev will start your server at <code>/docs</code>.</td></tr><tr><td>author</td><td>The author of the site.</td></tr><tr><td>ogImage</td><td>The Open Graph images of the site, but on the specific post page, you can use other ogImage instead.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>title</td>
+<td>The title of the site.</td>
+</tr>
+<tr>
+<td>description</td>
+<td>The description of the site.</td>
+</tr>
+<tr>
+<td>website</td>
+<td>Your final, deployed URL. Astro uses this full URL to generate your sitemap and canonical URLs in your final build. It is strongly recommended that you set this configuration to get the most out of Astro.</td>
+</tr>
+<tr>
+<td>lang</td>
+<td>The lang global attribute helps define the language of an element.</td>
+</tr>
+<tr>
+<td>base</td>
+<td>The base path to deploy to. Astro will use this path as the root for your pages and assets both in development and in production build. <br /> When you set it to <code>/docs</code>, astro dev will start your server at <code>/docs</code>.</td>
+</tr>
+<tr>
+<td>author</td>
+<td>The author of the site.</td>
+</tr>
+<tr>
+<td>ogImage</td>
+<td>The Open Graph images of the site, but on the specific post page, you can use other ogImage instead.</td>
+</tr>
+</tbody>
+</table>
 <h3>Header Links</h3>
 <p>Top jump link component configuration:</p>
 <pre><code>export const HEADER_LINKS: Link[] = [
@@ -396,32 +956,32 @@ git merge upstream/main --no-edit
   },
 ]
 </code></pre>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>name</td><td>The name of the social link.</td></tr><tr><td>url</td><td>The URL of the social link.</td></tr><tr><td>icon</td><td>The icon of the social link.</td></tr><tr><td>count</td><td>The number of followers of this social media link. This is an <code>optional</code> field.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>name</td>
+<td>The name of the social link.</td>
+</tr>
+<tr>
+<td>url</td>
+<td>The URL of the social link.</td>
+</tr>
+<tr>
+<td>icon</td>
+<td>The icon of the social link.</td>
+</tr>
+<tr>
+<td>count</td>
+<td>The number of followers of this social media link. This is an <code>optional</code> field.</td>
+</tr>
+</tbody>
+</table>
 <h3>Spotlight</h3>
 <pre><code>export const GITHUB_CONFIG: GithubConfig = {
   ENABLED: true,
@@ -429,28 +989,28 @@ git merge upstream/main --no-edit
   TOOLTIP_ENABLED: true,
 }
 </code></pre>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>ENABLED</td><td>Whether to enable GitHub features.</td></tr><tr><td>GITHUB_USERNAME</td><td>The GitHub username to fetch data.</td></tr><tr><td>TOOLTIP_ENABLED</td><td>Whether to enable Github Tooltip (the cursor hover card) features.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ENABLED</td>
+<td>Whether to enable GitHub features.</td>
+</tr>
+<tr>
+<td>GITHUB_USERNAME</td>
+<td>The GitHub username to fetch data.</td>
+</tr>
+<tr>
+<td>TOOLTIP_ENABLED</td>
+<td>Whether to enable Github Tooltip (the cursor hover card) features.</td>
+</tr>
+</tbody>
+</table>
 <h3>Skills</h3>
 <p>On the readme page, you can see a skill display area where you can showcase your skills by configuring the following code:</p>
 <pre><code>export const SKILLSSHOWCASE_CONFIG: SkillsShowcaseConfig = {
@@ -480,40 +1040,40 @@ git merge upstream/main --no-edit
   ],
 }
 </code></pre>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>SKILLS_ENABLED</td><td>Whether to enable SkillsShowcase features.</td></tr><tr><td>SKILLS_DATA</td><td>The data of the skills. A single object represents a row.</td></tr><tr><td>    direction</td><td>Each animation runs in two directions: <code>left</code> and <code>right</code>.</td></tr><tr><td>    skills</td><td>The skills array.</td></tr><tr><td>        name</td><td>The name of the skill.</td></tr><tr><td>        icon</td><td>The icon of the skill. Icons are from <a href="https://icon-sets.iconify.design/" rel="noopener noreferrer" target="_blank">Iconify</a>.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SKILLS_ENABLED</td>
+<td>Whether to enable SkillsShowcase features.</td>
+</tr>
+<tr>
+<td>SKILLS_DATA</td>
+<td>The data of the skills. A single object represents a row.</td>
+</tr>
+<tr>
+<td>    direction</td>
+<td>Each animation runs in two directions: <code>left</code> and <code>right</code>.</td>
+</tr>
+<tr>
+<td>    skills</td>
+<td>The skills array.</td>
+</tr>
+<tr>
+<td>        name</td>
+<td>The name of the skill.</td>
+</tr>
+<tr>
+<td>        icon</td>
+<td>The icon of the skill. Icons are from <a href="https://icon-sets.iconify.design/" rel="noopener noreferrer" target="_blank">Iconify</a>.</td>
+</tr>
+</tbody>
+</table>
 <div><div><div></div><div>TIP</div></div><div><p>It is recommended to run the project locally and check its effectiveness. It is suggested to have at least three different skills per line.</p></div></div>
 <h3>Posts</h3>
 <p>Here, we mainly display pinned posts. If there are no pinned posts, we will display the latest number of <code>size</code> posts based on <code>POSTS_CONFIG</code>.</p>]]></content:encoded>
@@ -527,7 +1087,7 @@ git merge upstream/main --no-edit
       <updated>2025-08-13T00:00:00.000Z</updated>
       <pubDate>2025-08-13T00:00:00.000Z</pubDate>
       <description><![CDATA[Complete Posts configuration: fields, list styles, post metadata layouts, OG image handling, frontmatter examples, markdown syntax, and expressive-code config.]]></description>
-      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.DuEOlrCu_2kyEMp.webp" alt="Posts Page Config" style="width: 100%; height: auto; margin-bottom: 1em;" />
+      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.DuEOlrCu_Z1wm2Rx.png" alt="Posts Page Config" style="width: 100%; height: auto; margin-bottom: 1em;" />
 <p>The following files are compatible with this document:</p>
 <ul>
 <li><code>src/pages/posts/[...id].astro</code> - post specific content display page.</li>
@@ -572,111 +1132,108 @@ git merge upstream/main --no-edit
 }
 </code></pre>
 <p>There are a few configuration attributes, please refer to the table below for details.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>title</td><td>Title displayed on browser tags and title displayed on list pages.</td></tr><tr><td>description</td><td>The metadata description in the <code>head</code> element of the list page.</td></tr><tr><td>introduce</td><td>The introduce below the title on the list page.</td></tr><tr><td>author</td><td>The author of the posts.</td></tr><tr><td>homePageConfig</td><td><strong>readme page</strong> configuration.</td></tr><tr><td>    size</td><td>The number of posts displayed on the <strong>readme page</strong>.</td></tr><tr><td>    type</td><td>In the <strong>read page</strong>, the style of displaying data in a list , <code>compact</code> 、<code>minimal</code> 、<code>time-line</code> or <code>image</code>.</td></tr><tr><td>    coverLayout <br />    (optional)</td><td>When the type is image, this attribute can set the position of the image in the card. You can choose left or right. If not set, it will appear alternately on the left and right.</td></tr><tr><td>postPageConfig</td><td>Same as homePageConfig above, but size represents the base number of pages and is used for <strong>post pages</strong>.</td></tr><tr><td>tagsPageConfig</td><td>Same as homePageConfig above, but size represents the base number of pages and is used for <strong>tag pages</strong>.</td></tr><tr><td>ogImageUseCover</td><td>Whether to use the cover image as the Open Graph image.</td></tr><tr><td>postType</td><td>The default display component for the top metadata of the post’s specific content display page.You can configure <code>metaOnly</code>、 <code>coverSplit</code>、<code>coverTop</code>. <br /> Can be replaced by frontmatter settings for content.</td></tr><tr><td>imageDarkenInDark</td><td>Whether to darken the image in the dark mode.</td></tr><tr><td>readMoreText</td><td>The text of the read more button.</td></tr><tr><td>prevPageText</td><td>The text of the previous page button.</td></tr><tr><td>nextPageText</td><td>The text of the next page button.</td></tr><tr><td>tocText</td><td>Title text of the directory</td></tr><tr><td>backToPostsText</td><td>The text of the back to posts button.</td></tr><tr><td>nextPostText</td><td>The text of the next post button.</td></tr><tr><td>prevPostText</td><td>The text of the previous post button.</td></tr><tr><td>recommendText</td><td>The text of the recommend tag.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>title</td>
+<td>Title displayed on browser tags and title displayed on list pages.</td>
+</tr>
+<tr>
+<td>description</td>
+<td>The metadata description in the <code>head</code> element of the list page.</td>
+</tr>
+<tr>
+<td>introduce</td>
+<td>The introduce below the title on the list page.</td>
+</tr>
+<tr>
+<td>author</td>
+<td>The author of the posts.</td>
+</tr>
+<tr>
+<td>homePageConfig</td>
+<td><strong>readme page</strong> configuration.</td>
+</tr>
+<tr>
+<td>    size</td>
+<td>The number of posts displayed on the <strong>readme page</strong>.</td>
+</tr>
+<tr>
+<td>    type</td>
+<td>In the <strong>read page</strong>, the style of displaying data in a list , <code>compact</code> 、<code>minimal</code> 、<code>time-line</code> or <code>image</code>.</td>
+</tr>
+<tr>
+<td>    coverLayout <br />    (optional)</td>
+<td>When the type is image, this attribute can set the position of the image in the card. You can choose left or right. If not set, it will appear alternately on the left and right.</td>
+</tr>
+<tr>
+<td>postPageConfig</td>
+<td>Same as homePageConfig above, but size represents the base number of pages and is used for <strong>post pages</strong>.</td>
+</tr>
+<tr>
+<td>tagsPageConfig</td>
+<td>Same as homePageConfig above, but size represents the base number of pages and is used for <strong>tag pages</strong>.</td>
+</tr>
+<tr>
+<td>ogImageUseCover</td>
+<td>Whether to use the cover image as the Open Graph image.</td>
+</tr>
+<tr>
+<td>postType</td>
+<td>The default display component for the top metadata of the post’s specific content display page.You can configure <code>metaOnly</code>、 <code>coverSplit</code>、<code>coverTop</code>. <br /> Can be replaced by frontmatter settings for content.</td>
+</tr>
+<tr>
+<td>imageDarkenInDark</td>
+<td>Whether to darken the image in the dark mode.</td>
+</tr>
+<tr>
+<td>readMoreText</td>
+<td>The text of the read more button.</td>
+</tr>
+<tr>
+<td>prevPageText</td>
+<td>The text of the previous page button.</td>
+</tr>
+<tr>
+<td>nextPageText</td>
+<td>The text of the next page button.</td>
+</tr>
+<tr>
+<td>tocText</td>
+<td>Title text of the directory</td>
+</tr>
+<tr>
+<td>backToPostsText</td>
+<td>The text of the back to posts button.</td>
+</tr>
+<tr>
+<td>nextPostText</td>
+<td>The text of the next post button.</td>
+</tr>
+<tr>
+<td>prevPostText</td>
+<td>The text of the previous post button.</td>
+</tr>
+<tr>
+<td>recommendText</td>
+<td>The text of the recommend tag.</td>
+</tr>
+</tbody>
+</table>
 <h4>Type &amp; PostType</h4>
 <p>In the above document, we mentioned configurable <code>types</code> for configuring the display style of list data on the readme page, posts page, and tags page, as well as configurable <code>postTypes</code> for displaying metadata at the top of the posts content page.</p>
 <p>Here is the specific style display of <code>type</code>:</p>
-<figure><img src="https://mica2727.github.io/_astro/compact-black.DMCWHrjD_2evXXq.webp" alt="" class="img-light" /><figcaption>compact</figcaption></figure>
-<figure><img src="https://mica2727.github.io/_astro/timeLine-black.jDSZqIn4_Z2hp2Yv.webp" alt="" class="img-light" /><figcaption>time-line</figcaption></figure>
-<figure><img src="https://mica2727.github.io/_astro/minimal-black.Dxsrn9wb_1l0yun.webp" alt="" class="img-light" /><figcaption>minimal</figcaption></figure>
-<figure><img src="https://mica2727.github.io/_astro/image-black.BeMdDApH_ZV1j5H.webp" alt="" class="img-light" /><figcaption>image</figcaption></figure>
+<img src="./assets/compact-black.png" alt="alt text" />
 <p>Here is the specific style display of <code>postType</code>:</p>
-<figure><img src="https://mica2727.github.io/_astro/metaOnly-black.CAi7aUXH_2gkuT1.webp" alt="" class="img-light" /><figcaption>metaOnly</figcaption></figure>
-<figure><img src="https://mica2727.github.io/_astro/coverTop-black.Cji_8Dx0_2wd6Gt.webp" alt="" class="img-light" /><figcaption>coverTop</figcaption></figure>
-<figure><img src="https://mica2727.github.io/_astro/coverSplit-black.BGSoc6qf_1NdheF.webp" alt="" class="img-light" /><figcaption>coverSplit</figcaption></figure>
+<figure><img src="https://mica2727.github.io/_astro/metaOnly-black.CAi7aUXH_Z1IJaSp.png" alt="" class="img-light" /><figcaption>metaOnly</figcaption></figure>
+<figure><img src="https://mica2727.github.io/_astro/coverTop-black.Cji_8Dx0_ZU4QyO.png" alt="" class="img-light" /><figcaption>coverTop</figcaption></figure>
+<figure><img src="https://mica2727.github.io/_astro/coverSplit-black.BGSoc6qf_Z1y0VNl.png" alt="" class="img-light" /><figcaption>coverSplit</figcaption></figure>
 <h3>Frontmatter</h3>
 <p>After discussing the external list and overall design of the post, let’s take a look at the content of the post together. These contents are all in the <code>src/content/posts</code> folder.</p>
 <p>Below is the frontmatter of the post content:</p>
@@ -718,68 +1275,68 @@ tags: ['Litos', 'Documentation']
       })),
 })
 </code></pre>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>title</td><td>Title of the post.</td></tr><tr><td>description</td><td>Overview of the content of the post, also used for SEO.</td></tr><tr><td>pubDate</td><td>Post release date.</td></tr><tr><td>tags</td><td>List of tags for posts</td></tr><tr><td>updatedDate</td><td>Latest update date of the post. <br /> In the sorting of the post list, the priority value is greater than the publication date.</td></tr><tr><td>author</td><td>The author of the post.</td></tr><tr><td>cover</td><td>When the type of the list is <code>image</code>, the cover image used for display, or the cover image displayed at the top of the postType <code>coverSplit</code> or <code>coverTop</code></td></tr><tr><td>ogImage</td><td>The Open Graph image of the post.</td></tr><tr><td>recommend</td><td>Whether to display the recommend tag.</td></tr><tr><td>postType</td><td>The display component for the top metadata of the post’s specific content display page. You can configure <code>metaOnly</code>、 <code>coverSplit</code>、<code>coverTop</code></td></tr><tr><td>coverLayout</td><td>When the type is <code>image</code>, this attribute can set the position of the image in the card. You can choose <code>left</code> or <code>right</code>. If not set, it will appear alternately on the left and right.</td></tr><tr><td>pinned</td><td>Whether to top the post.</td></tr><tr><td>draft</td><td>Whether to hide the post.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>title</td>
+<td>Title of the post.</td>
+</tr>
+<tr>
+<td>description</td>
+<td>Overview of the content of the post, also used for SEO.</td>
+</tr>
+<tr>
+<td>pubDate</td>
+<td>Post release date.</td>
+</tr>
+<tr>
+<td>tags</td>
+<td>List of tags for posts</td>
+</tr>
+<tr>
+<td>updatedDate</td>
+<td>Latest update date of the post. <br /> In the sorting of the post list, the priority value is greater than the publication date.</td>
+</tr>
+<tr>
+<td>author</td>
+<td>The author of the post.</td>
+</tr>
+<tr>
+<td>cover</td>
+<td>When the type of the list is <code>image</code>, the cover image used for display, or the cover image displayed at the top of the postType <code>coverSplit</code> or <code>coverTop</code></td>
+</tr>
+<tr>
+<td>ogImage</td>
+<td>The Open Graph image of the post.</td>
+</tr>
+<tr>
+<td>recommend</td>
+<td>Whether to display the recommend tag.</td>
+</tr>
+<tr>
+<td>postType</td>
+<td>The display component for the top metadata of the post’s specific content display page. You can configure <code>metaOnly</code>、 <code>coverSplit</code>、<code>coverTop</code></td>
+</tr>
+<tr>
+<td>coverLayout</td>
+<td>When the type is <code>image</code>, this attribute can set the position of the image in the card. You can choose <code>left</code> or <code>right</code>. If not set, it will appear alternately on the left and right.</td>
+</tr>
+<tr>
+<td>pinned</td>
+<td>Whether to top the post.</td>
+</tr>
+<tr>
+<td>draft</td>
+<td>Whether to hide the post.</td>
+</tr>
+</tbody>
+</table>
 <div><div><div></div><div>TIP</div></div><div><p>Regarding <code>cover</code> and <code>ogImage</code>.</p><p><code>Cover</code> and <code>ogImage</code> are two independent attributes, and the only one that can connect them is <code>POSTS_CONFIG.ogImageUseCover</code>.</p><p><code>POSTS_CONFIG.ogImageUseCover</code> is enabled by default, so you only need to write <code>cover</code> to configure <code>ogImage</code> at the same time. This applies to situations where the <code>cover</code> and <code>ogImage</code> are the same. If you want to customize <code>ogImage</code>, you can set it separately.</p><p>If <code>POSTS_CONFIG.ogImageUseCover</code> is not enabled, <code>ogImage</code> needs to be set separately. If you do not set it, the site’s <code>ogImage</code> will be used as a fallback.</p><p><code>POSTS_CONFIG.ogImageUseCover</code> &gt; <code>cover</code></p></div></div>
 <hr />
 <h3>Syntax and Code Style</h3>
@@ -862,36 +1419,36 @@ console.log(total({ flight: 1200, hotel: 450, meals: 180, transport: 60 })) // 1
 </code></pre>
 <h4>Tables</h4>
 <p>Sample schedule:</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Time</th><th>Place</th><th>Notes</th></tr></thead><tbody><tr><td>09:00</td><td>Old Town Square</td><td>Guided walking tour</td></tr><tr><td>12:30</td><td>Riverside Cafe</td><td>Lunch + short rest</td></tr><tr><td>18:00</td><td>City Pier</td><td>Sunset cruise</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Place</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>09:00</td>
+<td>Old Town Square</td>
+<td>Guided walking tour</td>
+</tr>
+<tr>
+<td>12:30</td>
+<td>Riverside Cafe</td>
+<td>Lunch + short rest</td>
+</tr>
+<tr>
+<td>18:00</td>
+<td>City Pier</td>
+<td>Sunset cruise</td>
+</tr>
+</tbody>
+</table>
 <h4>Links and Images</h4>
 <p>More tips: <a href="https://example.com/travel" rel="noopener noreferrer" target="_blank">Official Tourism Board</a></p>
 <p>Trip photo:
-<img src="https://mica2727.github.io/_astro/home.DfiDpdST_gTJAi.webp" alt="City skyline" style="width:50%" /></p>
+<img src="https://mica2727.github.io/_astro/home.DfiDpdST_Q7AE0.jpg" alt="City skyline" style="width:50%" /></p>
 <h4>Horizontal Rule</h4>
 <hr />
 <h4>Inline Code</h4>
@@ -1006,68 +1563,68 @@ export default defineEcConfig({
 PUBLIC_GITHUB_CLIENT_SECRET=your-github-client-secret
 </code></pre>
 <h4>Config Properties</h4>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>enabled</td><td>Whether to enable the comment system.</td></tr><tr><td>system</td><td>Comment system to use. Options: <code>gitalk</code>, <code>none</code>.</td></tr><tr><td>clientID</td><td>GitHub OAuth App Client ID.</td></tr><tr><td>clientSecret</td><td>GitHub OAuth App Client Secret.</td></tr><tr><td>repo</td><td>The GitHub repository name for storing comment issues.</td></tr><tr><td>owner</td><td>The GitHub username of the repository owner.</td></tr><tr><td>admin</td><td>Array of GitHub usernames who can initialize comment issues.</td></tr><tr><td>language</td><td>Display language. e.g. <code>en-US</code>, <code>zh-CN</code>, <code>zh-TW</code>.</td></tr><tr><td>perPage</td><td>Number of comments per page.</td></tr><tr><td>pagerDirection</td><td>Comment sorting direction. <code>last</code> (newest first) or <code>first</code> (oldest first).</td></tr><tr><td>createIssueManually</td><td>If <code>true</code>, issues must be created manually. If <code>false</code>, auto-created on first visit by admin.</td></tr><tr><td>distractionFreeMode</td><td>If <code>true</code>, enables full-screen overlay when typing a comment.</td></tr><tr><td>enableHotKey</td><td>Whether to enable <code>Cmd/Ctrl + Enter</code> shortcut to submit comments.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>enabled</td>
+<td>Whether to enable the comment system.</td>
+</tr>
+<tr>
+<td>system</td>
+<td>Comment system to use. Options: <code>gitalk</code>, <code>none</code>.</td>
+</tr>
+<tr>
+<td>clientID</td>
+<td>GitHub OAuth App Client ID.</td>
+</tr>
+<tr>
+<td>clientSecret</td>
+<td>GitHub OAuth App Client Secret.</td>
+</tr>
+<tr>
+<td>repo</td>
+<td>The GitHub repository name for storing comment issues.</td>
+</tr>
+<tr>
+<td>owner</td>
+<td>The GitHub username of the repository owner.</td>
+</tr>
+<tr>
+<td>admin</td>
+<td>Array of GitHub usernames who can initialize comment issues.</td>
+</tr>
+<tr>
+<td>language</td>
+<td>Display language. e.g. <code>en-US</code>, <code>zh-CN</code>, <code>zh-TW</code>.</td>
+</tr>
+<tr>
+<td>perPage</td>
+<td>Number of comments per page.</td>
+</tr>
+<tr>
+<td>pagerDirection</td>
+<td>Comment sorting direction. <code>last</code> (newest first) or <code>first</code> (oldest first).</td>
+</tr>
+<tr>
+<td>createIssueManually</td>
+<td>If <code>true</code>, issues must be created manually. If <code>false</code>, auto-created on first visit by admin.</td>
+</tr>
+<tr>
+<td>distractionFreeMode</td>
+<td>If <code>true</code>, enables full-screen overlay when typing a comment.</td>
+</tr>
+<tr>
+<td>enableHotKey</td>
+<td>Whether to enable <code>Cmd/Ctrl + Enter</code> shortcut to submit comments.</td>
+</tr>
+</tbody>
+</table>
 <div><div><div></div><div>NOTE</div></div><div><p>To disable comments entirely, set <code>enabled: false</code> or <code>system: 'none'</code> in <code>COMMENT_CONFIG</code>.</p></div></div>
 <div><div><div></div><div>CAUTION</div></div><div><p>The <code>clientID</code> and <code>clientSecret</code> are read from environment variables via <code>import.meta.env</code>. Make sure to add <code>.env</code> to your <code>.gitignore</code> file (already included by default) to avoid leaking secrets.</p></div></div>
 <section><h2>Footnotes</h2>
@@ -1087,7 +1644,7 @@ PUBLIC_GITHUB_CLIENT_SECRET=your-github-client-secret
       <updated>2025-08-12T00:00:00.000Z</updated>
       <pubDate>2025-08-12T00:00:00.000Z</pubDate>
       <description><![CDATA[Enhance Markdown with callouts, Expressive Code blocks, image caption directives, video embeds, styled links, badges, and details.]]></description>
-      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.BKthU1GI_ykCju.webp" alt="Markdown enhanced syntax" style="width: 100%; height: auto; margin-bottom: 1em;" />
+      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.BKthU1GI_Z12Ozzc.png" alt="Markdown enhanced syntax" style="width: 100%; height: auto; margin-bottom: 1em;" />
 <p>This guide has made slight changes based on the <a href="https://astro-antfustyle-theme.vercel.app/blog/markdown-mdx-extended-features/" rel="noopener noreferrer" target="_blank">markdown-mdx-extended-features</a>.</p>
 <h2>Callouts</h2>
 <p>Supported by the <a href="https://github.com/lin-stephanie/rehype-callouts" rel="noopener noreferrer" target="_blank">rehype-callouts</a> , you can configure the plugin in <code>plugins/index.ts</code>.</p>
@@ -1339,11 +1896,11 @@ console.log('I am on line 6')
 ![](assets/cover.png)
 :::
 </code></pre>
-<figure><img src="https://mica2727.github.io/_astro/cover.BKthU1GI_ykCju.webp" alt="" /><figcaption>This Is a <strong>Figcaption</strong> with <em><code>&lt;figure&gt;</code> Attrs</em></figcaption></figure>
-<figure><img src="https://mica2727.github.io/_astro/cover.BKthU1GI_ykCju.webp" alt="" style="width:600px" /><figcaption>This is a <strong>figcaption</strong> with <em><code>&lt;img&gt;</code> attrs</em>.</figcaption></figure>
-<figure><img src="https://mica2727.github.io/_astro/cover.BKthU1GI_ykCju.webp" alt="" class="no-zoom" /><figcaption>This is a <strong>figcaption</strong> with <code>class:no-zoom</code>.</figcaption></figure>
-<figure><img src="https://mica2727.github.io/_astro/cover.BKthU1GI_ykCju.webp" alt="If [caption] not set, the alt text from ![]() will be used as the figcaption." /><figcaption>If [caption] not set, the alt text from ![]() will be used as the figcaption.</figcaption></figure>
-<figure><img src="https://mica2727.github.io/_astro/image-black.BeMdDApH_ZV1j5H.webp" alt="" class="img-light" /><figcaption>This example shows different images for light (add <code>class:img-light</code>) and dark (add <code>class:img-dark</code>) modes.</figcaption></figure>
+<figure><img src="https://mica2727.github.io/_astro/cover.BKthU1GI_Z12Ozzc.png" alt="" /><figcaption>This Is a <strong>Figcaption</strong> with <em><code>&lt;figure&gt;</code> Attrs</em></figcaption></figure>
+<figure><img src="https://mica2727.github.io/_astro/cover.BKthU1GI_Z12Ozzc.png" alt="" style="width:600px" /><figcaption>This is a <strong>figcaption</strong> with <em><code>&lt;img&gt;</code> attrs</em>.</figcaption></figure>
+<figure><img src="https://mica2727.github.io/_astro/cover.BKthU1GI_Z12Ozzc.png" alt="" class="no-zoom" /><figcaption>This is a <strong>figcaption</strong> with <code>class:no-zoom</code>.</figcaption></figure>
+<figure><img src="https://mica2727.github.io/_astro/cover.BKthU1GI_Z12Ozzc.png" alt="If [caption] not set, the alt text from ![]() will be used as the figcaption." /><figcaption>If [caption] not set, the alt text from ![]() will be used as the figcaption.</figcaption></figure>
+<figure><img src="https://mica2727.github.io/_astro/image-black.BeMdDApH_ZcDdei.png" alt="" class="img-light" /><figcaption>This example shows different images for light (add <code>class:img-light</code>) and dark (add <code>class:img-dark</code>) modes.</figcaption></figure>
 <div><div><div></div><div>WARNING</div></div><div><p>Setting an image’s <code>width</code> attribute directly may cause blurriness. <a href="https://github.com/Dnzzk2/Litos/discussions/17" rel="noopener noreferrer" target="_blank">Learn more</a></p></div></div>
 <h3>image-a</h3>
 <p>The custom directive wraps an image inside a link, making it clickable.</p>
@@ -1369,9 +1926,9 @@ console.log('I am on line 6')
 ![OG image](assets/cover.png)
 :::
 </code></pre>
-<a href="https://github.com/Dnzzk2/Litos" rel="noopener noreferrer" target="_blank"><img src="https://mica2727.github.io/_astro/cover.BKthU1GI_ykCju.webp" alt="OG image" /></a>
-<a href="https://github.com/Dnzzk2/Litos" rel="noopener noreferrer" target="_blank"><img src="https://mica2727.github.io/_astro/cover.BKthU1GI_ykCju.webp" alt="OG image" style="margin-bottom:-1rem;transform:scaleX(1.1) scaleY(1.1)" /></a>
-<a href="https://github.com/Dnzzk2/Litos" rel="noopener noreferrer" target="_blank"><figure><img src="https://mica2727.github.io/_astro/cover.BKthU1GI_ykCju.webp" alt="OG image" style="padding-top:1rem" /><figcaption>This example shows <code>:::image-a</code> wraps around <code>:::image-figure</code> (both are interchangeable).</figcaption></figure></a>
+<a href="https://github.com/Dnzzk2/Litos" rel="noopener noreferrer" target="_blank"><img src="https://mica2727.github.io/_astro/cover.BKthU1GI_Z12Ozzc.png" alt="OG image" /></a>
+<a href="https://github.com/Dnzzk2/Litos" rel="noopener noreferrer" target="_blank"><img src="https://mica2727.github.io/_astro/cover.BKthU1GI_Z12Ozzc.png" alt="OG image" style="margin-bottom:-1rem;transform:scaleX(1.1) scaleY(1.1)" /></a>
+<a href="https://github.com/Dnzzk2/Litos" rel="noopener noreferrer" target="_blank"><figure><img src="https://mica2727.github.io/_astro/cover.BKthU1GI_Z12Ozzc.png" alt="OG image" style="padding-top:1rem" /><figcaption>This example shows <code>:::image-a</code> wraps around <code>:::image-figure</code> (both are interchangeable).</figcaption></figure></a>
 <h3>image-figure-polaroid</h3>
 <p>Polaroid style images with a border and shadow.</p>
 <p>In order to ensure the style size on the phone, I have set a minimum width of 300px, and you can modify and expand the style in <code>src/styles/picture.css</code>.</p>
@@ -1403,10 +1960,10 @@ cover.png
 :::
 :::::
 </code></pre>
-<p>This is a <strong>figcaption</strong> with <em><code>&lt;img&gt;</code> attrs</em>.</p><img src="https://mica2727.github.io/_astro/cover.BKthU1GI_ykCju.webp" alt="OG image" />
-<img src="https://mica2727.github.io/_astro/cover.BKthU1GI_ykCju.webp" alt="OG image" /><p>cover.png</p>
-<img src="https://mica2727.github.io/_astro/cover.BKthU1GI_ykCju.webp" alt="OG image" />
-<img src="https://mica2727.github.io/_astro/cover.BKthU1GI_ykCju.webp" alt="OG image" />
+<p>This is a <strong>figcaption</strong> with <em><code>&lt;img&gt;</code> attrs</em>.</p><img src="https://mica2727.github.io/_astro/cover.BKthU1GI_Z12Ozzc.png" alt="OG image" />
+<img src="https://mica2727.github.io/_astro/cover.BKthU1GI_Z12Ozzc.png" alt="OG image" /><p>cover.png</p>
+<img src="https://mica2727.github.io/_astro/cover.BKthU1GI_Z12Ozzc.png" alt="OG image" />
+<img src="https://mica2727.github.io/_astro/cover.BKthU1GI_Z12Ozzc.png" alt="OG image" />
 <h2>GitHub Card</h2>
 <p>Congratulations from <a href="https://github.com/oopsunix" rel="noopener noreferrer" target="_blank">oopsunix</a></p>
 <pre><code>::github{repo="Dnzzk2/Litos"}
@@ -1532,7 +2089,7 @@ Details Dropdown<ul>
       <updated>2025-08-11T00:00:00.000Z</updated>
       <pubDate>2025-08-11T00:00:00.000Z</pubDate>
       <description><![CDATA[Configure Projects and Tags pages: page texts (PROJECTS_CONFIG, TAGS_CONFIG), project content frontmatter, file locations, and usage examples.]]></description>
-      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Cz2psVoH_Z1OReC1.webp" alt="Project And Tag Page Config" style="width: 100%; height: auto; margin-bottom: 1em;" />
+      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Cz2psVoH_1alfv5.png" alt="Project And Tag Page Config" style="width: 100%; height: auto; margin-bottom: 1em;" />
 <p>Due to the small size of the Project and tag page configurations, they are merged into one document.</p>
 <p>The following files are compatible with this document:</p>
 <ul>
@@ -1550,28 +2107,28 @@ Details Dropdown<ul>
   introduce: 'The examples of my projects.',
 }
 </code></pre>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>title</td><td>Title displayed on browser tags and title displayed on page.</td></tr><tr><td>description</td><td>The metadata description in the <code>head</code> element of the page.</td></tr><tr><td>introduce</td><td>The introduce below the title on the page.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>title</td>
+<td>Title displayed on browser tags and title displayed on page.</td>
+</tr>
+<tr>
+<td>description</td>
+<td>The metadata description in the <code>head</code> element of the page.</td>
+</tr>
+<tr>
+<td>introduce</td>
+<td>The introduce below the title on the page.</td>
+</tr>
+</tbody>
+</table>
 <h3>Project content</h3>
 <p>The content displayed on the project page comes from <code>/src/content/projects</code>.</p>
 <p>Its writing style is similar to posts: one MDX file represents one project.</p>
@@ -1589,52 +2146,52 @@ star: 32
 fork: 7
 ---
 </code></pre>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>name</td><td>Project name.</td></tr><tr><td>description</td><td>Short description shown with the project card.</td></tr><tr><td>githubUrl</td><td>GitHub repository URL of the project.</td></tr><tr><td>website</td><td>Project website or demo URL.</td></tr><tr><td>type</td><td>Display type for the project card. For now, <code>'image'</code> shows a thumbnail.</td></tr><tr><td>icon</td><td>Icon path for the project (supports paths under <code>public/</code>).</td></tr><tr><td>imageClass</td><td>Extra classes for sizing the image (e.g., Tailwind classes).</td></tr><tr><td>star</td><td>Stars count (optional).</td></tr><tr><td>fork</td><td>Forks count (optional).</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>name</td>
+<td>Project name.</td>
+</tr>
+<tr>
+<td>description</td>
+<td>Short description shown with the project card.</td>
+</tr>
+<tr>
+<td>githubUrl</td>
+<td>GitHub repository URL of the project.</td>
+</tr>
+<tr>
+<td>website</td>
+<td>Project website or demo URL.</td>
+</tr>
+<tr>
+<td>type</td>
+<td>Display type for the project card. For now, <code>'image'</code> shows a thumbnail.</td>
+</tr>
+<tr>
+<td>icon</td>
+<td>Icon path for the project (supports paths under <code>public/</code>).</td>
+</tr>
+<tr>
+<td>imageClass</td>
+<td>Extra classes for sizing the image (e.g., Tailwind classes).</td>
+</tr>
+<tr>
+<td>star</td>
+<td>Stars count (optional).</td>
+</tr>
+<tr>
+<td>fork</td>
+<td>Forks count (optional).</td>
+</tr>
+</tbody>
+</table>
 <h3>Tag Page Config</h3>
 <pre><code>export const TAGS_CONFIG: TagsConfig = {
   title: 'Tags',
@@ -1642,28 +2199,28 @@ fork: 7
   introduce: 'All the tags for posts are here, you can click to filter them.',
 }
 </code></pre>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>title</td><td>Title displayed on browser tags and title displayed on the tag statistics page.</td></tr><tr><td>description</td><td>The metadata description in the <code>head</code> element of the tag statistics page.</td></tr><tr><td>introduce</td><td>The introduce below the title on the tag statistics page.</td></tr></tbody></table>]]></content:encoded>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>title</td>
+<td>Title displayed on browser tags and title displayed on the tag statistics page.</td>
+</tr>
+<tr>
+<td>description</td>
+<td>The metadata description in the <code>head</code> element of the tag statistics page.</td>
+</tr>
+<tr>
+<td>introduce</td>
+<td>The introduce below the title on the tag statistics page.</td>
+</tr>
+</tbody>
+</table>]]></content:encoded>
       <author>Dnzzk2</author>
       <category>Litos</category><category>Documentation</category>
     </item>
@@ -1674,7 +2231,7 @@ fork: 7
       <updated>2025-08-10T00:00:00.000Z</updated>
       <pubDate>2025-08-10T00:00:00.000Z</pubDate>
       <description><![CDATA[Current implementation notes for the Photos page, including PHOTOS_CONFIG, PhotosList, and getPhotos().]]></description>
-      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_Z1UoMh2.webp" alt="Photos Page Config" style="width: 100%; height: auto; margin-bottom: 1em;" />
+      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_DJGdb.png" alt="Photos Page Config" style="width: 100%; height: auto; margin-bottom: 1em;" />
 <p>This document describes the current implementation of the Photos page.</p>
 <h2>Current file structure</h2>
 <ul>
@@ -1746,40 +2303,40 @@ const { title, description, introduce } = PHOTOS_CONFIG
 ]
 </code></pre>
 <h3>PhotoData fields</h3>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Field</th><th>Meaning</th></tr></thead><tbody><tr><td><code>title</code></td><td>Timeline title</td></tr><tr><td><code>icon</code></td><td>Left-side timeline icon</td></tr><tr><td><code>description</code></td><td>Optional timeline description</td></tr><tr><td><code>date</code></td><td>Timeline date</td></tr><tr><td><code>travel</code></td><td>Optional extra label</td></tr><tr><td><code>photos</code></td><td>Array of <code>Photo</code> objects</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>title</code></td>
+<td>Timeline title</td>
+</tr>
+<tr>
+<td><code>icon</code></td>
+<td>Left-side timeline icon</td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td>Optional timeline description</td>
+</tr>
+<tr>
+<td><code>date</code></td>
+<td>Timeline date</td>
+</tr>
+<tr>
+<td><code>travel</code></td>
+<td>Optional extra label</td>
+</tr>
+<tr>
+<td><code>photos</code></td>
+<td>Array of <code>Photo</code> objects</td>
+</tr>
+</tbody>
+</table>
 <h2>How <code>getPhotos()</code> works</h2>
 <p>Current implementation:</p>
 <pre><code>function getPhotos(dir: string, alt: string, variants: PolaroidVariant[]): Photo[] {
@@ -1799,28 +2356,28 @@ const { title, description, introduce } = PHOTOS_CONFIG
 }
 </code></pre>
 <h3>Parameter meaning</h3>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Parameter</th><th>Meaning</th></tr></thead><tbody><tr><td><code>dir</code></td><td>Folder name under <code>src/assets/photos</code></td></tr><tr><td><code>alt</code></td><td>Shared <code>alt</code> text for every image returned from that folder</td></tr><tr><td><code>variants</code></td><td>Ratio list matched to the sorted images by index</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>dir</code></td>
+<td>Folder name under <code>src/assets/photos</code></td>
+</tr>
+<tr>
+<td><code>alt</code></td>
+<td>Shared <code>alt</code> text for every image returned from that folder</td>
+</tr>
+<tr>
+<td><code>variants</code></td>
+<td>Ratio list matched to the sorted images by index</td>
+</tr>
+</tbody>
+</table>
 <h3>Important behavior</h3>
 <ol>
 <li><code>getPhotos()</code> first filters all imported images by folder name.</li>
@@ -1847,40 +2404,40 @@ const { title, description, introduce } = PHOTOS_CONFIG
 06.webp
 </code></pre>
 <p>Then the mapping is:</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>File</th><th>Applied variant</th></tr></thead><tbody><tr><td><code>01.webp</code></td><td>first item in the array -&gt; <code>3x4</code></td></tr><tr><td><code>02.webp</code></td><td>second item in the array -&gt; <code>3x4</code></td></tr><tr><td><code>03.webp</code></td><td>third item in the array -&gt; <code>3x4</code></td></tr><tr><td><code>04.webp</code></td><td>fourth item in the array -&gt; <code>3x4</code></td></tr><tr><td><code>05.webp</code></td><td>fifth item in the array -&gt; <code>3x4</code></td></tr><tr><td><code>06.webp</code></td><td>sixth item in the array -&gt; <code>3x4</code></td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Applied variant</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>01.webp</code></td>
+<td>first item in the array -&gt; <code>3x4</code></td>
+</tr>
+<tr>
+<td><code>02.webp</code></td>
+<td>second item in the array -&gt; <code>3x4</code></td>
+</tr>
+<tr>
+<td><code>03.webp</code></td>
+<td>third item in the array -&gt; <code>3x4</code></td>
+</tr>
+<tr>
+<td><code>04.webp</code></td>
+<td>fourth item in the array -&gt; <code>3x4</code></td>
+</tr>
+<tr>
+<td><code>05.webp</code></td>
+<td>fifth item in the array -&gt; <code>3x4</code></td>
+</tr>
+<tr>
+<td><code>06.webp</code></td>
+<td>sixth item in the array -&gt; <code>3x4</code></td>
+</tr>
+</tbody>
+</table>
 <p>So if you want the first photo in the folder to use <code>3x4</code>, the first item in the third array must be <code>3x4</code>.</p>
 <p>If you want mixed ratios, write them in the same order as the sorted files:</p>
 <pre><code>photos: getPhotos('2025-03-01-dongqianhu', 'Ningbo - Dongqian Lake', ['4x5', '1x1', '4x3'])

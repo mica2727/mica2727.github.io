@@ -5,7 +5,7 @@
   <subtitle>Toutes mes créations, à venir, ou déjà réalisé, mon propre blog.</subtitle>
   <link href="https://mica2727.github.io/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://mica2727.github.io" rel="alternate" type="text/html"/>
-  <updated>2026-12-03T14:10:58.735Z</updated>
+  <updated>2026-12-07T09:23:50.530Z</updated>
   <language>fr</language>
   <id>https://mica2727.github.io/</id>
   <author>
@@ -496,7 +496,20 @@ Il reste beaucoup de chose avant que ça devienne possible de l’utilisé, mais
 <h4>Prix de l’application</h4>
 <p>Aucune idée à ce jour.</p>
 <h4>Amélioration</h4>
-<p>Aucune prévue à ce jour.</p>]]></content>
+<table>
+<thead>
+<tr>
+<th>Tâches réalisés</th>
+<th>Fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sauvegarde des précédentes opérations dans un fichier de config .json</td>
+<td>✔️</td>
+</tr>
+</tbody>
+</table>]]></content>
     <category term="Test" />
     <category term="MyPost" />
   </entry>

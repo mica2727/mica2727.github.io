@@ -9,8 +9,8 @@
     <managingEditor>Ixios</managingEditor>
     <webMaster>Ixios</webMaster>
     <author>Ixios</author>
-    <pubDate>2026-12-03T14:10:59.232Z</pubDate>
-    <lastBuildDate>2026-12-03T14:10:59.232Z</lastBuildDate>
+    <pubDate>2026-12-07T09:23:51.212Z</pubDate>
+    <lastBuildDate>2026-12-07T09:23:51.212Z</lastBuildDate>
     <generator>Astro Litos Theme</generator>
     <atom:link href="https://mica2727.github.io/rss.xml" rel="self" type="application/rss+xml" />
     
@@ -474,7 +474,20 @@ Il reste beaucoup de chose avant que ça devienne possible de l’utilisé, mais
 <h4>Prix de l’application</h4>
 <p>Aucune idée à ce jour.</p>
 <h4>Amélioration</h4>
-<p>Aucune prévue à ce jour.</p>]]></content:encoded>
+<table>
+<thead>
+<tr>
+<th>Tâches réalisés</th>
+<th>Fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sauvegarde des précédentes opérations dans un fichier de config .json</td>
+<td>✔️</td>
+</tr>
+</tbody>
+</table>]]></content:encoded>
       <author>Ixios</author>
       <category>Test</category><category>MyPost</category>
     </item>

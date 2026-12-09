@@ -9,8 +9,8 @@
     <managingEditor>Ixios</managingEditor>
     <webMaster>Ixios</webMaster>
     <author>Ixios</author>
-    <pubDate>2026-12-09T11:28:05.784Z</pubDate>
-    <lastBuildDate>2026-12-09T11:28:05.784Z</lastBuildDate>
+    <pubDate>2026-12-09T13:37:22.344Z</pubDate>
+    <lastBuildDate>2026-12-09T13:37:22.344Z</lastBuildDate>
     <generator>Astro Litos Theme</generator>
     <atom:link href="https://mica2727.github.io/rss.xml" rel="self" type="application/rss+xml" />
     
@@ -443,13 +443,13 @@ Nouvelle amélioration prévue ? tu peux le voir sur la <a href="../mypost">Road
       <category>Test</category><category>MyPost</category>
     </item>
     <item>
-      <title>HopMapEditor</title>
+      <title>HopCashPlan</title>
       <link>https://mica2727.github.io/posts/hopcashplan</link>
       <guid>https://mica2727.github.io/posts/hopcashplan</guid>
       <updated>2026-12-01T00:00:00.000Z</updated>
       <pubDate>2026-12-01T00:00:00.000Z</pubDate>
-      <description><![CDATA[Description détaillé de mon application HopMapEditor]]></description>
-      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_DJGdb.png" alt="HopMapEditor" style="width: 100%; height: auto; margin-bottom: 1em;" />
+      <description><![CDATA[Description détaillé de mon application HopCashPlan]]></description>
+      <content:encoded><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_DJGdb.png" alt="HopCashPlan" style="width: 100%; height: auto; margin-bottom: 1em;" />
 <p>Bonjour à tous,</p>
 <p>Ici, je décris toutes les améliorations de l’application HopCalorie, son utilité,
 le pourquoi j’ai créé cette application, et un lien vers le téléchargement de celle-ci.</p>

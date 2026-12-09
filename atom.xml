@@ -5,7 +5,7 @@
   <subtitle>Toutes mes créations, à venir, ou déjà réalisé, mon propre blog.</subtitle>
   <link href="https://mica2727.github.io/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://mica2727.github.io" rel="alternate" type="text/html"/>
-  <updated>2026-12-09T11:28:05.263Z</updated>
+  <updated>2026-12-09T13:37:21.819Z</updated>
   <language>fr</language>
   <id>https://mica2727.github.io/</id>
   <author>
@@ -462,7 +462,7 @@ Nouvelle amélioration prévue ? tu peux le voir sur la <a href="../mypost">Road
     <category term="MyPost" />
   </entry>
   <entry>
-    <title>HopMapEditor</title>
+    <title>HopCashPlan</title>
     <link href="https://mica2727.github.io/posts/hopcashplan" rel="alternate" type="text/html"/>
     <id>https://mica2727.github.io/posts/hopcashplan</id>
     <updated>2026-12-01T00:00:00.000Z</updated>
@@ -470,8 +470,8 @@ Nouvelle amélioration prévue ? tu peux le voir sur la <a href="../mypost">Road
     <author>
       <name>Ixios</name>
     </author>
-    <summary type="text">Description détaillé de mon application HopMapEditor</summary>
-    <content type="html"><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_DJGdb.png" alt="HopMapEditor" style="width: 100%; height: auto; margin-bottom: 1em;" />
+    <summary type="text">Description détaillé de mon application HopCashPlan</summary>
+    <content type="html"><![CDATA[<img src="https://mica2727.github.io/_astro/cover.Do3E5r53_DJGdb.png" alt="HopCashPlan" style="width: 100%; height: auto; margin-bottom: 1em;" />
 <p>Bonjour à tous,</p>
 <p>Ici, je décris toutes les améliorations de l’application HopCalorie, son utilité,
 le pourquoi j’ai créé cette application, et un lien vers le téléchargement de celle-ci.</p>

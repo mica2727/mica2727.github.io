@@ -5,7 +5,7 @@
   <subtitle>Toutes mes créations, à venir, ou déjà réalisé, mon propre blog.</subtitle>
   <link href="https://mica2727.github.io/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://mica2727.github.io" rel="alternate" type="text/html"/>
-  <updated>2026-12-09T13:44:57.207Z</updated>
+  <updated>2026-12-10T10:42:46.520Z</updated>
   <language>fr</language>
   <id>https://mica2727.github.io/</id>
   <author>
@@ -505,6 +505,11 @@ Il reste beaucoup de chose avant que ça devienne possible de l’utilisé, mais
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>Ajout d’un compte à rebours qui indique la date restante jusqu’au prochain mois.</td>
+<td>✔️</td>
+<td>10.12.26</td>
+</tr>
 <tr>
 <td>Restriction de la précision sur 2 décimales pour la case “Montant disponible”.</td>
 <td>✔️</td>

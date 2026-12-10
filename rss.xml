@@ -9,8 +9,8 @@
     <managingEditor>Ixios</managingEditor>
     <webMaster>Ixios</webMaster>
     <author>Ixios</author>
-    <pubDate>2026-12-09T13:44:57.714Z</pubDate>
-    <lastBuildDate>2026-12-09T13:44:57.714Z</lastBuildDate>
+    <pubDate>2026-12-10T10:42:47.034Z</pubDate>
+    <lastBuildDate>2026-12-10T10:42:47.034Z</lastBuildDate>
     <generator>Astro Litos Theme</generator>
     <atom:link href="https://mica2727.github.io/rss.xml" rel="self" type="application/rss+xml" />
     
@@ -483,6 +483,11 @@ Il reste beaucoup de chose avant que ça devienne possible de l’utilisé, mais
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>Ajout d’un compte à rebours qui indique la date restante jusqu’au prochain mois.</td>
+<td>✔️</td>
+<td>10.12.26</td>
+</tr>
 <tr>
 <td>Restriction de la précision sur 2 décimales pour la case “Montant disponible”.</td>
 <td>✔️</td>
